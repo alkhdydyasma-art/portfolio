@@ -235,6 +235,19 @@
       `<div class="media"><img src="${esc(assetPath(w, imgs[0]))}" alt="" loading="lazy" decoding="async" data-fallback=""></div>`;
   }
 
+  const videosOf = (w) => (w.videos || []).filter(Boolean).map((v) => (typeof v === 'string' ? { src: v } : v));
+  const vidBadge = (w) => videosOf(w).length
+    ? `<span class="vid-badge"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>${videosOf(w).length > 1 ? `${videosOf(w).length} فيديو` : 'فيديو'}</span>` : '';
+
+  function videosHTML(w) {
+    const vids = videosOf(w);
+    if (!vids.length) return '';
+    return `<div class="w-videos${vids.length > 1 ? ' is-multi' : ''}">${vids.map((v) => `<figure class="w-video">
+        <video controls playsinline preload="metadata"${v.poster ? ` poster="${esc(assetPath(w, v.poster))}"` : ''} src="${esc(assetPath(w, v.src))}"></video>
+        ${v.caption ? `<figcaption>${esc(v.caption)}</figcaption>` : ''}
+      </figure>`).join('')}</div>`;
+  }
+
   function kpiLine(w) {
     const k = headKpi(w);
     if (!k) return '';
@@ -246,7 +259,7 @@
     const d = domainMap.get(w.domain);
     const extra = Math.max(0, (w.kpis || []).length - 1);
     return `<article class="wcard">
-      <div class="wcard-media">${thumbHTML(w, true)}</div>
+      <div class="wcard-media">${thumbHTML(w, true)}${vidBadge(w)}</div>
       <div class="wcard-body">
         <div class="meta"><span class="badge badge-year">${esc(yearLabel(w.year))}</span>${d ? `<span class="badge badge-domain">${esc(d.label)}</span>` : ''}</div>
         <h3 class="wcard-title">${esc(w.title)}</h3>
@@ -265,7 +278,7 @@
   function cardHTML(w) {
     const d = domainMap.get(w.domain);
     return `<article class="wcard wcard-sm">
-      <div class="wcard-media">${thumbHTML(w, false)}</div>
+      <div class="wcard-media">${thumbHTML(w, false)}${vidBadge(w)}</div>
       <div class="wcard-body">
         <div class="meta"><span class="badge badge-year">${esc(yearLabel(w.year))}</span>${d ? `<span class="badge badge-domain">${esc(d.label)}</span>` : ''}</div>
         <h3 class="wcard-title">${esc(w.title)}</h3>
@@ -633,6 +646,7 @@
   function closeModal(el) {
     if (!el || el.hidden) return;
     el.hidden = true;
+    $$('video', el).forEach((v) => { try { v.pause(); } catch (e) { /* تجاهل */ } });
     if (!$$('.modal').some((m) => !m.hidden)) document.body.classList.remove('modal-open');
     if (/^#(work\/|builder)/.test(location.hash)) history.replaceState(null, '', `#${state.view}`);
     if (lastFocus && document.contains(lastFocus)) lastFocus.focus();
@@ -657,6 +671,7 @@
         <h2 id="work-modal-title">${esc(w.title)}</h2>
         ${w.subtitle ? `<p>${esc(w.subtitle)}</p>` : ''}
       </header>
+      ${videosHTML(w)}
       ${galleryHTML}
       <ol class="blueprint">
         <li class="bp-step"><span class="bp-no">1</span><div>
@@ -674,6 +689,7 @@
           <h3>الشاهد والرابط والاستدامة</h3>
           ${paras(w.sustainability)}
           ${linkHTML}
+          ${videosOf(w).length ? `<p class="muted small">مقاطع الفيديو معروضة أعلى النافذة (${videosOf(w).length}).</p>` : ''}
           ${imgs.length ? `<p class="muted small">لقطات الشاهد معروضة في المستعرض أعلى النافذة (${imgs.length}).</p>` : ''}
           ${!w.sustainability && !w.link && !imgs.length ? '<p class="muted">تُضاف الشواهد والروابط عند توفرها.</p>' : ''}
         </div></li>
