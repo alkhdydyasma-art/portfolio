@@ -898,7 +898,7 @@ const PORTFOLIO_DATA = {
       ],
       sustainability: 'القالب نفسه طُوّر في 1448 إلى منظومة تصنيف بثلاث فئات وتدخلات موجّهة.',
       link: '',
-      images: [],
+      images: ['results-1447-summary.jpg', 'results-1447-chart.jpg'],
       tags: ['تحليل النتائج', 'خطة علاجية', 'خطة إثرائية', 'اختبار تشخيصي', 'التقنية الرقمية 2']
     },
     {
@@ -923,7 +923,7 @@ const PORTFOLIO_DATA = {
       ],
       sustainability: 'قالب يُعاد استخدامه لكل فصل وفترة بتغيير أسماء المهام، ويغذي التواصل مع أولياء الأمور والخطة العلاجية.',
       link: '',
-      images: [],
+      images: ['daily-follow-up.jpg'],
       tags: ['تقويم تكويني', 'متابعة يومية', 'Excel', 'مدرستي', 'تحليل الأداء']
     },
     {
@@ -950,7 +950,7 @@ const PORTFOLIO_DATA = {
       ],
       sustainability: 'القالب يُعاد لأي اختبار عملي بتغيير بنود السلّم، ويغذي الخطة العلاجية مباشرة.',
       link: '',
-      images: [],
+      images: ['rubric-tracker-table.jpg', 'rubric-tracker-chart.jpg'],
       tags: ['Rubric', 'تقييم عملي', 'تحليل المهارات', 'أتمتة', 'Inkscape', 'التقنية الرقمية 2']
     },
     {
@@ -1076,7 +1076,8 @@ const PORTFOLIO_DATA = {
       ],
       sustainability: 'من توصيات التقرير تكرار النشاط في مناسبات أخرى وتوفير الدعم التقني.',
       link: '',
-      images: [],
+      videos: [{ src: 'arduino-class.mp4', poster: 'arduino-class.jpg', caption: 'شرح محاكاة الأردوينو على الشاشة التفاعلية ضمن برنامج النشاط' }],
+      images: ['ai-activity-arduino-intro.jpg', 'ai-activity-report.jpg'],
       tags: ['نشاط صفي', 'ذكاء اصطناعي', 'قيم', 'هوية وطنية', 'عمل جماعي']
     },
     {
