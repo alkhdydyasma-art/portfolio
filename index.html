@@ -1,0 +1,260 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>أسماء حمدان الخديدي | الملف المهني التنفيذي والأرشيف السنوي</title>
+  <meta name="claude:search" content="ملف مهني تنفيذي باللغة العربية يعرض أعمالاً وأنظمة رقمية كدراسات حالة بمؤشرات أثر. أربعة أقسام: الأعمال، والاستراتيجيات التدريسية، والتقييم الوظيفي والتطوير المهني، والأرشيف السنوي، مع فلاتر ونافذة تفاصيل. تصميم هادئ بالكحلي والأخضر الزمردي. يشبه بورتفوليو شخصي أو سيرة ذاتية تفاعلية.">
+  <meta name="description" content="الملف المهني التنفيذي لأسماء حمدان محمد الخديدي: هندسة الحلول التطويرية، أتمتة العمليات، حوكمة البيانات، تصميم تجربة المستخدم، وقياس الأثر — مع أرشيف سنوي تراكمي للأعمال والشواهد.">
+  <meta name="author" content="أسماء حمدان محمد الخديدي">
+  <meta name="copyright" content="© أسماء حمدان محمد الخديدي — جميع الحقوق محفوظة">
+  <meta name="theme-color" content="#0F2942">
+  <meta property="og:type" content="profile">
+  <meta property="og:title" content="أسماء حمدان الخديدي | الملف المهني التنفيذي">
+  <meta property="og:description" content="هندسة الحلول، أتمتة العمليات، تجربة المستخدم، وقياس الأثر.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230F2942'/%3E%3Ccircle cx='46' cy='18' r='6' fill='%230D9488'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">تخطَّ إلى المحتوى</a>
+
+  <!-- ═════════ الترويسة الثابتة (حفظ الحقوق) ═════════ -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#impact" aria-label="الصفحة الرئيسية">
+        <span class="brand-mark" id="brand-mark" aria-hidden="true"></span>
+        <span class="brand-text">
+          <span class="brand-name" id="brand-name"></span>
+          <span class="brand-rights" id="brand-rights"></span>
+        </span>
+      </a>
+      <nav class="header-nav" id="header-nav" aria-label="أقسام الملف">
+        <a href="#impact" data-nav="impact">الأعمال</a>
+        <a href="#strategies" data-nav="strategies">الاستراتيجيات</a>
+        <a href="#performance" data-nav="performance">التقييم والتطوير</a>
+        <a href="#archive" data-nav="archive">الأرشيف</a>
+      </nav>
+      <a class="btn btn-accent btn-sm btn-summary" href="summary.html">الملخص التنفيذي</a>
+      <button class="btn btn-ghost btn-print" type="button" id="btn-print" aria-label="طباعة أو حفظ كملف PDF">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9V3h12v6M6 18H4a1 1 0 0 1-1-1v-6a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v6a1 1 0 0 1-1 1h-2M6 14h12v7H6z"/></svg>
+        <span>PDF</span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ترويسة خاصة بالطباعة فقط -->
+  <div class="print-header print-only" id="print-header"></div>
+
+  <main id="main">
+    <!-- ═════════ التعريف والمؤشرات ═════════ -->
+    <section class="hero">
+      <div class="container">
+        <div id="hero"></div>
+        <div class="stats" id="stats" aria-label="مؤشرات تراكمية"></div>
+      </div>
+    </section>
+
+    <!-- ═════════ أوضاع العرض والفلاتر ═════════ -->
+    <section class="toolbar no-print" id="toolbar" aria-label="تصفية الأعمال">
+      <div class="container">
+
+        <div class="filters">
+          <label class="field field-year">
+            <span class="field-label">السنة</span>
+            <select id="f-year"></select>
+          </label>
+          <div class="field field-domains">
+            <span class="field-label" id="domains-label">المجال</span>
+            <div class="chips" id="f-domains" role="group" aria-labelledby="domains-label"></div>
+          </div>
+          <label class="field field-search">
+            <span class="field-label">بحث</span>
+            <input type="search" id="f-search" placeholder="ابحث بعنوان أو تقنية أو كلمة…" autocomplete="off">
+          </label>
+          <button class="btn btn-ghost btn-reset" type="button" id="f-reset" hidden>إعادة الضبط</button>
+        </div>
+        <p class="result-count" id="result-count" aria-live="polite"></p>
+      </div>
+    </section>
+
+    <!-- ═════════ ١) الأعمال ═════════ -->
+    <section class="view" id="view-impact" data-view-panel="impact">
+      <div class="container">
+        <div class="showcase no-print" id="showcase" aria-label="مستعرض الأعمال المميزة"></div>
+        <header class="section-head section-head-row">
+          <div>
+            <p class="eyebrow">دراسات حالة</p>
+            <h2>أبرز الأعمال وأثرها</h2>
+          </div>
+          <p class="lead">افتح أي عمل لقراءة التحدي، والحل، والمؤشرات، والشاهد.</p>
+        </header>
+        <div class="work-grid" id="impact-featured"></div>
+        <div id="impact-more-wrap">
+          <h3 class="subhead" id="impact-more-title">أعمال ومبادرات مكمّلة</h3>
+          <div class="work-grid work-grid-sm" id="impact-grid"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═════════ ٢) الاستراتيجيات التدريسية ═════════ -->
+    <section class="view" id="view-strategies" data-view-panel="strategies" hidden>
+      <div class="container">
+        <header class="section-head" id="strategies-head">
+          <p class="eyebrow">الممارسة التدريسية</p>
+          <h2>الاستراتيجيات التدريسية المطبَّقة</h2>
+          <p class="lead">كل استراتيجية مربوطة بالأعمال التي طُبّقت فيها فعلاً، ويمكن فتح أي عمل للاطلاع على شواهده.</p>
+        </header>
+        <div class="strategies" id="strategies"></div>
+      </div>
+    </section>
+
+    <!-- ═════════ الوضع ٢: الأداء الوظيفي والتطوير المهني ═════════ -->
+    <section class="view" id="view-performance" data-view-panel="performance" hidden>
+      <div class="container">
+        <header class="section-head">
+          <p class="eyebrow">الأداء الوظيفي</p>
+          <h2>ربط الأعمال ببنود التقييم الوظيفي</h2>
+          <p class="lead">لكل بند شاهد مباشر يمكن فتحه والاطلاع على تفاصيله ولقطاته الموثقة.</p>
+        </header>
+        <div id="eval-coverage"></div>
+        <div class="eval-matrix" id="eval-matrix"></div>
+
+        <header class="section-head section-head-sub">
+          <p class="eyebrow">التطوير المهني</p>
+          <h2>السجل التراكمي للتطوير المهني</h2>
+        </header>
+        <div id="pd-record"></div>
+
+        <header class="section-head section-head-sub" id="credentials">
+          <p class="eyebrow">الاعتمادات</p>
+          <h2>الاعتمادات والشهادات المهنية</h2>
+        </header>
+        <div class="cert-grid" id="cert-list"></div>
+      </div>
+    </section>
+
+    <!-- ═════════ الوضع ٣: الأرشيف السنوي ═════════ -->
+    <section class="view" id="view-archive" data-view-panel="archive" hidden>
+      <div class="container">
+        <header class="section-head">
+          <p class="eyebrow">الأرشيف السنوي</p>
+          <h2>سجل الأعمال والشواهد حسب السنة الدراسية</h2>
+          <p class="lead">أرشيف تراكمي يحفظ أعمال كل سنة وشواهدها بشكل مستقل، مع ملخص لأبرز المحطات والأرقام.</p>
+        </header>
+        <nav class="year-nav no-print" id="year-nav" aria-label="التنقل بين السنوات"></nav>
+        <div id="archive"></div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ═════════ التذييل الثابت (حفظ الحقوق والملكية الفكرية) ═════════ -->
+  <footer class="site-footer" id="site-footer"></footer>
+
+  <!-- ═════════ نافذة تفاصيل العمل ═════════ -->
+  <div class="modal" id="work-modal" hidden>
+    <div class="modal-backdrop" data-close></div>
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="work-modal-title" tabindex="-1">
+      <button class="modal-close" type="button" data-close aria-label="إغلاق">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+      <div class="modal-content" id="work-modal-content"></div>
+    </div>
+  </div>
+
+  <!-- ═════════ عارض الصور ═════════ -->
+  <div class="lightbox" id="lightbox" hidden role="dialog" aria-modal="true" aria-label="عرض لقطة الشاشة">
+    <button class="modal-close lightbox-close" type="button" data-close-lightbox aria-label="إغلاق">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
+    <button type="button" class="slider-btn lb-prev" data-lb-step="-1" aria-label="السابقة"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
+    <button type="button" class="slider-btn lb-next" data-lb-step="1" aria-label="التالية"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg></button>
+    <figure>
+      <img id="lightbox-img" alt="">
+      <figcaption id="lightbox-cap"></figcaption>
+    </figure>
+  </div>
+
+  <!-- ═════════ أداة «إضافة عمل / سنة جديدة» (تُفتح عبر #builder) ═════════ -->
+  <div class="modal" id="builder-modal" hidden>
+    <div class="modal-backdrop" data-close></div>
+    <div class="modal-dialog modal-wide" role="dialog" aria-modal="true" aria-labelledby="builder-title" tabindex="-1">
+      <button class="modal-close" type="button" data-close aria-label="إغلاق">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+      <div class="modal-content">
+        <p class="eyebrow">أداة خاصة بصاحبة الملف</p>
+        <h2 id="builder-title">إضافة عمل أو سنة جديدة</h2>
+        <p class="muted">عبّئي الحقول ثم انسخي الكود المولَّد والصقيه في <code>data.js</code>. الأداة لا تحفظ شيئاً على الخادم؛ هي مولّد كود فقط.</p>
+
+        <div class="builder-tabs" role="tablist">
+          <button type="button" role="tab" class="is-active" data-btab="work" aria-selected="true">عمل جديد</button>
+          <button type="button" role="tab" data-btab="year" aria-selected="false">سنة جديدة</button>
+        </div>
+
+        <!-- نموذج العمل -->
+        <form class="builder-form" id="builder-work" data-bpanel="work" novalidate>
+          <div class="form-grid">
+            <label class="field"><span class="field-label">السنة الدراسية (هجري) *</span><input id="b-year" inputmode="numeric" placeholder="1448" required></label>
+            <label class="field"><span class="field-label">المعرّف (إنجليزي، اختياري)</span><input id="b-id" dir="ltr" placeholder="يُولَّد تلقائياً إن تُرك فارغاً"></label>
+            <label class="field span-2"><span class="field-label">العنوان *</span><input id="b-title" required></label>
+            <label class="field span-2"><span class="field-label">وصف مختصر</span><input id="b-subtitle"></label>
+            <label class="field"><span class="field-label">المجال *</span><select id="b-domain"></select></label>
+            <label class="field"><span class="field-label">طبيعة العمل</span><select id="b-type"></select></label>
+            <fieldset class="field span-2">
+              <legend class="field-label">بنود التقييم الوظيفي المرتبطة</legend>
+              <div class="check-grid" id="b-eval"></div>
+            </fieldset>
+            <label class="field span-2"><span class="field-label">١) التحدي أو الفجوة التشغيلية</span><textarea id="b-challenge" rows="3"></textarea></label>
+            <label class="field span-2"><span class="field-label">٢) الحل التطويري والهندسة التقنية</span><textarea id="b-solution" rows="3"></textarea></label>
+            <label class="field span-2"><span class="field-label">التقنيات والأدوات (افصلي بفاصلة)</span><input id="b-tech" placeholder="Airtable, n8n, Supabase"></label>
+            <label class="field span-2"><span class="field-label">٣) مؤشرات الأثر — سطر لكل مؤشر بصيغة: القيمة | الوصف</span><textarea id="b-kpis" rows="3" placeholder="أقل من 15 ث | زمن إتمام الإجراء&#10;120 | عدد المستفيدات"></textarea></label>
+            <label class="field span-2"><span class="field-label">٤) الاستدامة وقابلية التوسع</span><input id="b-sustain"></label>
+            <label class="field span-2"><span class="field-label">رابط المعاينة الحية</span><input id="b-link" dir="ltr" type="url" placeholder="https://"></label>
+            <label class="field span-2"><span class="field-label">أسماء صور الشواهد في مجلد السنة (افصلي بفاصلة)</span><input id="b-images" dir="ltr" placeholder="work-1.png, work-2.png"></label>
+            <label class="field span-2"><span class="field-label">كلمات مفتاحية (افصلي بفاصلة)</span><input id="b-tags"></label>
+            <label class="check span-2"><input type="checkbox" id="b-featured"> إبرازه كدراسة حالة رئيسية</label>
+          </div>
+          <p class="form-error" id="b-error" role="alert"></p>
+          <div class="builder-actions">
+            <button type="submit" class="btn btn-primary">توليد الكود</button>
+            <button type="reset" class="btn btn-ghost">مسح الحقول</button>
+          </div>
+        </form>
+
+        <!-- نموذج السنة -->
+        <form class="builder-form" id="builder-year" data-bpanel="year" hidden novalidate>
+          <div class="form-grid">
+            <label class="field"><span class="field-label">السنة الدراسية (هجري) *</span><input id="y-id" inputmode="numeric" placeholder="1449" required></label>
+            <label class="field"><span class="field-label">المقابل الميلادي</span><input id="y-greg" placeholder="2027 – 2028"></label>
+            <label class="field span-2"><span class="field-label">ملخص العام</span><textarea id="y-summary" rows="3"></textarea></label>
+            <label class="field span-2"><span class="field-label">أبرز المحطات (سطر لكل محطة)</span><textarea id="y-highlights" rows="3"></textarea></label>
+            <label class="field"><span class="field-label">ساعات/نقاط التطوير المهني لهذا العام</span><input id="y-hours" inputmode="numeric" placeholder="0"></label>
+          </div>
+          <p class="form-error" id="y-error" role="alert"></p>
+          <div class="builder-actions">
+            <button type="submit" class="btn btn-primary">توليد الكود</button>
+            <button type="reset" class="btn btn-ghost">مسح الحقول</button>
+          </div>
+        </form>
+
+        <div class="builder-output" id="builder-output" hidden>
+          <div id="builder-snippets"></div>
+          <div class="builder-preview-wrap" id="builder-preview-wrap" hidden>
+            <p class="field-label">معاينة البطاقة</p>
+            <div id="builder-preview"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
