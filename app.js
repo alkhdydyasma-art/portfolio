@@ -61,6 +61,9 @@
     pdRecords.forEach((r) => set.add(r.year));
     return [...set].filter(Boolean).sort((a, b) => Number(b) - Number(a));
   })();
+  const CUR_YEAR = yearsAll[0];
+  const isCur = (w) => !w || w.year === CUR_YEAR;
+  const curWorks = works.filter(isCur);
   const yearInfo = (id) => (DATA.years || []).find((y) => String(y.id) === String(id)) || { id, label: `${id} هـ` };
   const yearLabel = (id) => yearInfo(id).label || `${id} هـ`;
   const pdForYear = (id) => pdRecords.filter((r) => r.year === String(id)).reduce((s, r) => s + (Number(r.hours) || 0), 0);
@@ -306,7 +309,7 @@
       c.github && `<a class="btn btn-ghost btn-sm" href="${esc(c.github)}" target="_blank" rel="noopener">GitHub</a>`
     ].filter(Boolean).join('');
 
-    const ev = profile.evidenceHighlights || [];
+    const ev = (profile.evidenceHighlights || []).filter((h) => !h.work || isCur(workMap.get(h.work)));
     const role = (profile.roles || [])[0] || '';
     $('#hero').innerHTML = `<div class="hero-grid">
       <div class="hero-main">
@@ -333,9 +336,9 @@
       </aside>` : ''}
     </div>`;
 
-    const covered = evalItems.filter((e) => works.some((w) => (w.evalItems || []).includes(e.id))).length;
+    const covered = evalItems.filter((e) => curWorks.some((w) => (w.evalItems || []).includes(e.id))).length;
     const stats = [
-      { v: works.length, l: 'عملاً ومنجزاً موثّقاً' },
+      { v: curWorks.length, l: `عملاً موثّقاً في ${CUR_YEAR} هـ` },
       { v: totalPD, l: `${pdUnit} تطوير مهني معتمدة` },
       { v: certs.length, l: 'اعتماداً وشهادة وبرنامجاً' },
       { v: yearsAll.length, l: 'سنوات دراسية مؤرشفة' },
@@ -456,7 +459,12 @@
     const featured = list.filter((w) => w.featured);
     const rest = list.filter((w) => !w.featured);
     $('#impact-featured').innerHTML = featured.length ? featured.map(caseHTML).join('') : (rest.length ? '' : emptyHTML());
+    const older = works.length - curWorks.length;
     $('#impact-grid').innerHTML = rest.map(cardHTML).join('');
+    let note = $('#impact-archive-note');
+    if (!note) { note = document.createElement('p'); note.id = 'impact-archive-note'; note.className = 'archive-note'; $('#view-impact').appendChild(note); }
+    note.hidden = !older;
+    note.innerHTML = `أعمال السنوات السابقة (${older} عملاً) محفوظة في <a href="#archive" data-nav="archive">الأرشيف السنوي</a> ويمكن البحث فيها.`;
     $('#impact-more-wrap').hidden = !rest.length;
     $('#impact-more-title').hidden = !featured.length;
     initSliders($('#view-impact'));
@@ -518,8 +526,9 @@
     $('#af-items').innerHTML = `<section class="af-part">
       <h3 class="af-part-title"><span>ثانياً</span>الشواهد وفق عناصر تقويم الأداء الوظيفي</h3>
       ${evalItems.map((e, i) => {
-        const it = items[e.id] || { groups: [] };
-        const n = (it.groups || []).reduce((a, g) => a + (g.evidence || []).length, 0);
+        const raw = items[e.id] || { groups: [] };
+        const it = { ...raw, groups: (raw.groups || []).map((g) => ({ ...g, evidence: (g.evidence || []).filter((x) => !x.work || isCur(workMap.get(x.work))) })).filter((g) => g.evidence.length) };
+        const n = it.groups.reduce((a, g) => a + g.evidence.length, 0);
         return `<article class="af-item" id="af-${esc(e.id)}">
           <header class="af-item-head"><span class="af-no">${i + 1}</span>
             <div><h4>${esc(e.label)}</h4>${it.desc ? `<p>${esc(it.desc)}</p>` : ''}</div>
@@ -530,9 +539,9 @@
       }).join('')}
     </section>`;
 
-    $('#af-thanks').innerHTML = (AF.thanks || []).map(afEvidenceHTML).join('');
+    $('#af-thanks').innerHTML = (AF.thanks || []).filter((x) => !x.work || isCur(workMap.get(x.work))).map(afEvidenceHTML).join('');
     $('#af-initiatives').innerHTML = (AF.initiatives || []).map((id) => {
-      const w = workMap.get(id); if (!w) return '';
+      const w = workMap.get(id); if (!w || !isCur(w)) return '';
       return afEvidenceHTML({ label: w.title, work: id, img: (w.images || [])[0] });
     }).join('');
   }
@@ -660,6 +669,7 @@
     const tb = $('#toolbar');
     const show = FILTER_VIEWS.includes(state.view);
     tb.hidden = !show;
+    const fy = $('#f-year')?.closest('.field-year'); if (fy) fy.hidden = state.view === 'impact';
     if (!show) return;
     const anchor = state.view === 'impact' ? $('#showcase') : $('#view-archive .section-head');
     if (anchor && anchor.nextElementSibling !== tb) anchor.after(tb);
@@ -674,12 +684,14 @@
       $$(`.header-nav [data-nav="${v}"]`).forEach((nav) =>
         v === state.view ? nav.setAttribute('aria-current', 'page') : nav.removeAttribute('aria-current'));
     });
-    if (state.view === 'impact') renderImpact(list);
-    if (state.view === 'strategies') renderStrategies(works);
-    if (state.view === 'performance') renderPerformance(works);
+    if (state.view === 'impact') renderImpact(list.filter(isCur));
+    if (state.view === 'strategies') renderStrategies(curWorks);
+    if (state.view === 'performance') renderPerformance(curWorks);
     if (state.view === 'archive') renderArchive(list);
 
-    $('#result-count').textContent = isFiltering()
+    $('#result-count').textContent = state.view === 'impact'
+      ? (isFiltering() ? `يُعرض ${list.filter(isCur).length} من أعمال ${CUR_YEAR} هـ` : `${curWorks.length} عملاً في ${CUR_YEAR} هـ — أعمال السنوات السابقة في الأرشيف`)
+      : isFiltering()
       ? `يُعرض ${list.length} من أصل ${works.length} عملاً`
       : `${works.length} عملاً موثّقاً عبر ${yearsAll.length} سنوات دراسية`;
   }
@@ -687,6 +699,7 @@
   function setView(view, opts = {}) {
     if (!VIEWS.includes(view)) view = 'impact';
     state.view = view;
+    if (view === 'impact') state.year = 'all';
     render();
     if (opts.push !== false && location.hash !== `#${view}`) history.replaceState(null, '', `#${view}`);
     if (opts.scroll) $(`#view-${state.view}`).scrollIntoView({ behavior: reducedMotion ? 'auto' : 'smooth', block: 'start' });

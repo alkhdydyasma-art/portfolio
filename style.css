@@ -959,3 +959,8 @@ button.ev:hover { box-shadow: var(--shadow); transform: translateY(-2px); }
   .af-item, .af-card { break-inside: avoid; }
   .af-ev { box-shadow: none !important; transform: none !important; }
 }
+
+/* ملاحظة الأرشيف أسفل عرض الأعمال */
+.archive-note{margin:1.5rem 0 0;padding:.8rem 1rem;border:1px dashed var(--line,#d5dbe3);border-radius:10px;font-size:.9rem;color:var(--muted,#5b6472);text-align:center}
+.archive-note a{font-weight:600}
+@media print{.archive-note{display:none}}

@@ -68,7 +68,8 @@
     var esc = function (v) { return String(v == null ? '' : v).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); };
     var P = D.profile || {};
     var works = (D.works || []).filter(function (w) { return w && !w.hidden; });
-    var feat = works.filter(function (w) { return w.featured; }).sort(function (a, b) { return Number(b.year) - Number(a.year); });
+    var CUR = String(Math.max.apply(null, works.map(function (w) { return Number(w.year) || 0; })));
+    var feat = works.filter(function (w) { return w.featured && String(w.year) === CUR; }).sort(function (a, b) { return Number(b.year) - Number(a.year); });
     var pd = D.professionalDevelopment || { records: [] };
     var total = (pd.records || []).reduce(function (s, r) { return s + (Number(r.hours) || 0); }, 0);
     var years = Array.from(new Set(works.map(function (w) { return w.year; }))).sort();
