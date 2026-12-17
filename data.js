@@ -279,7 +279,7 @@ const PORTFOLIO_DATA = {
         { label: 'التعلم بالمحطات', work: 'sdlc-review-app', img: 'sdlc-stations.jpg' },
         { label: 'التعلم باللعب ولعب الأدوار', work: 'game-based-pm-simulation', img: 'play-learning-report.jpg' },
         { label: 'التعلم بالمشاريع بأدوار محاسَبة', work: 'app-inventor-group-projects-1448', img: 'ai2-firstaid-home.jpg' },
-        { label: 'التعليم المتمايز بثلاثة مستويات', work: 'innovation-exhibition-1448', img: 'flowchart-3-levels.jpg' },
+        { label: 'التعليم المتمايز بثلاثة مستويات', work: 'flowchart-differentiated-1448', img: 'flowchart-3-levels.jpg' },
         { label: 'المحاكاة: أردوينو على Wokwi', work: 'steam-arduino-1447', img: 'arduino-wokwi-blink.jpg' },
         { label: 'درس تفاعلي: «بصمتي مسؤوليتي» (95 طالبة)', work: 'basmati-cyber-1448', img: 'basmati-lesson-screens.jpg' },
         { label: 'غرفة الهروب الرقمية', work: 'escape-rooms-ai2offline' }
@@ -313,8 +313,9 @@ const PORTFOLIO_DATA = {
         { label: 'ميثاق الانضباط والتفاعل الإيجابي', work: 'classroom-environment-1448', img: 'charter.jpg' },
         { label: 'حائط الطالبات المتميزات', work: 'sdlc-review-app', img: 'sdlc-motivation-wall.jpg' },
         { label: 'لوحة تصدر منصة مدرستي', work: 'classroom-environment-1448', img: 'madrasati-leaderboard.jpg' },
-        { label: 'مهام متدرجة بثلاثة مستويات', work: 'innovation-exhibition-1448', img: 'flowchart-3-levels.jpg' },
+        { label: 'مهام متدرجة بثلاثة مستويات', work: 'flowchart-differentiated-1448', img: 'flowchart-3-levels.jpg' },
         { label: 'وضع تسهيلات لصعوبات التعلم ومسار إثرائي', work: 'ai2-mastery-challenge-1448', img: 'mastery-support-mode.jpg' },
+        { label: 'تنفيذ يدوي للطالبة التي تتعلم باليد', work: 'flowchart-differentiated-1448', img: 'flowchart-handson.jpg' },
         { label: 'تعليم متمايز حسب أنماط التعلم (VARK)', work: 'web-design-differentiated-1447', img: 'vark-visual-css.jpg' }
       ] } ] },
       e9: { desc: 'قواعد الصف، ضبط السلوك', groups: [ { evidence: [
@@ -345,9 +346,10 @@ const PORTFOLIO_DATA = {
           { label: 'مهمة تطبيقية على Wokwi', work: 'steam-arduino-1447', img: 'arduino-wokwi-blink.jpg' } ] },
         { label: 'تقويم المشاريع', evidence: [
           { label: 'بطاقة تقييم: 4 مشتركة + 6 فردية', work: 'app-inventor-group-projects-1448', img: 'ai2-firstaid-home.jpg' },
-          { label: 'تحكيم نماذج ريادية', work: 'riyadi-entrepreneurship-1447' } ] },
+          { label: 'تحكيم نماذج ريادية', work: 'riyadi-entrepreneurship-1447' },
+          { label: 'واجهات أولية لكبار السن (تحليل المتطلبات)', work: 'wireframes-elderly-1448', img: 'wireframes-elderly-2.jpg' } ] },
         { label: 'تقويم متمايز', evidence: [
-          { label: 'مهام بثلاثة مستويات (مبتدئ، متوسط، متقدم)', work: 'innovation-exhibition-1448', img: 'flowchart-3-levels.jpg' } ] },
+          { label: 'مهام بثلاثة مستويات (مبتدئ، متوسط، متقدم)', work: 'flowchart-differentiated-1448', img: 'flowchart-3-levels.jpg' } ] },
         { label: 'تقويم ختامي وقياس الأثر', evidence: [
           { label: 'مقارنة قبلي وبعدي: حجم أثر 1.48', work: 'results-analysis-1448', img: 'impact-report-cyber.jpg' },
           { label: 'اختبار محاكٍ لأولمبياد نسمو', work: 'nasmo-simulator' } ] },
@@ -377,7 +379,7 @@ const PORTFOLIO_DATA = {
     { name: 'التعلم بالمحطات', how: 'تدور الفرق على محطات تطبيقية لكل مرحلة من الوحدة ضمن حصة واحدة محددة الزمن.',
       works: ['sdlc-review-app'] },
     { name: 'التعليم المتمايز', how: 'تصنيف الطالبات حسب أنماط التعلم (VARK) ومستويات الأداء، ومواد ومهام تناسب كل فئة.',
-      works: ['ai2-mastery-challenge-1448', 'web-design-differentiated-1447', 'innovation-exhibition-1448', 'classroom-environment-1448', 'results-analysis-1448'] },
+      works: ['ai2-mastery-challenge-1448', 'flowchart-differentiated-1448', 'web-design-differentiated-1447', 'wireframes-elderly-1448', 'classroom-environment-1448', 'results-analysis-1448'] },
     { name: 'التقويم التكويني والتغذية الراجعة الفورية', how: 'رصد مستمر للإنجاز بأدوات تحسب الدرجة تلقائياً وتكشف المهارة الناقصة لكل طالبة في وقتها.',
       works: ['classroom-analytics-1448', 'daily-follow-up-record-1447', 'practical-rubric-tracker-1447', 'nasmo-simulator', 'classroom-environment-1448', 'digital-stars-1448'] },
     { name: 'التدريس العلاجي والإثرائي المبني على البيانات', how: 'تحليل النتائج وتصنيف الطالبات إلى فئات، ثم تدخلات علاجية وإثرائية موجَّهة لكل فئة ومتابعة أثرها.',
@@ -519,7 +521,8 @@ const PORTFOLIO_DATA = {
         { value: 'دون إنترنت', label: 'استمرار التطبيق العملي عند انقطاع الاتصال' }
       ],
       sustainability: 'الدروس منشورة برابط دائم، وتُعاد مع كل دفعة.',
-      link: 'https://sites.google.com/view/interactive-leeson/full-page-embed',
+      link: 'https://sites.google.com/view/digital-escape-room-3d/full-page-embed',
+      docs: [{ label: 'تطبيق الدرس التفاعلي (Interactive Lesson App)', href: 'https://sites.google.com/view/interactive-leeson/full-page-embed' }],
       images: [],
       tags: ['غرف هروب', 'ثلاثي الأبعاد', 'الأمن السيبراني', 'البصمة الرقمية', 'دروس تفاعلية', 'AI2Offline']
     },
@@ -1057,7 +1060,7 @@ const PORTFOLIO_DATA = {
       solution:
         'تنظيم معرض يجمع مخرجات الطالبات: واجهات أولية (Wireframes) لتطبيق يخدم كبار السن بعد تحليل احتياجاتهم كتطبيق لمرحلة ' +
         'تحليل المتطلبات في دورة حياة النظام، ومهام برمجية متدرجة بثلاثة مستويات (مبتدئ، متوسط، متقدم للموهوبات)، ' +
-        'ومنصة لتحويل الكود إلى مخططات سير العمل، ومشاريع جانت، وأعمال فنية رقمية.',
+        'ومنصة لتحويل الكود إلى مخططات سير العمل، ومشاريع جانت، ورسومات تخيلية للطالبات لروبوتات وأنظمة ذكية تخدم المجتمع.',
       tech: ['Wireframes', 'UX', 'Flowcharts', 'Gantt', 'تعلم متمايز'],
       kpis: [
         { value: '3 مستويات', label: 'مهام مخططات سير العمل: مبتدئ، متوسط، متقدم للموهوبات', src: 'لوحة تحويل الكود إلى مخططات سير العمل' },
@@ -1065,8 +1068,61 @@ const PORTFOLIO_DATA = {
       ],
       sustainability: 'معرض سنوي يتراكم فيه نتاج الطالبات ويُعرض في الفعاليات المدرسية.',
       link: '',
-      images: ['flowchart-3-levels.jpg', 'code-to-flowchart.jpg', 'exhibition-gantt.jpg'],
+      images: ['robot-drawing-1.jpg', 'robot-drawing-3.jpg', 'robot-drawing-2.jpg', 'exhibition-gantt.jpg', 'wireframes-elderly-2.jpg'],
       tags: ['معرض', 'ابتكارات', 'تجربة مستخدم', 'Wireframes', 'تعلم متمايز']
+    },
+    {
+      id: 'wireframes-elderly-1448',
+      year: '1448',
+      title: 'تصميم تطبيق لكبار السن: تحليل المتطلبات وواجهات أولية دامجة',
+      subtitle: 'تطبيق عملي لمرحلة تحليل المتطلبات في دورة حياة النظام: مشكلة حقيقية، وفئة مستهدفة، وواجهات لمستخدم يعاني صعوبات بصرية أو حركية',
+      domain: 'innovation',
+      type: 'innovation',
+      featured: false,
+      evalItems: ['e4', 'e8', 'e11'],
+      challenge:
+        'مرحلة تحليل المتطلبات تُدرَّس غالباً تعريفاً نظرياً، فلا تمارس الطالبة التفكير في مستخدم حقيقي يختلف عنها في احتياجاته.',
+      solution:
+        'تطبيق عملي لمرحلة تحليل المتطلبات: حدّدت الطالبات مشكلة، ودرسن احتياجات فئة مستهدفة هي كبار السن، ثم صمّمن واجهات أولية (Wireframes) ' +
+        'لمستخدم يعاني صعوبات بصرية أو حركية، مع مراعاة سهولة الاستخدام وتلبية الاحتياجات الخاصة.\n' +
+        'ومن حلول الطالبات في الواجهات: زر تكبير الخط، وقارئ صوتي للنصوص، ومساعد صوتي بالذكاء الاصطناعي، وأزرار كبيرة للتكبير والتصغير، ' +
+        'ودرجات ألوان مناسبة لعمى الألوان، وخلفية سوداء عالية التباين، وأيقونات كبيرة مع شرح لكل أيقونة.\n' +
+        'مهمة تُنمّي مهارات التفكير العليا: التحليل، والتعاطف مع المستخدم، والتصميم.',
+      tech: ['تحليل المتطلبات', 'Wireframes', 'تجربة المستخدم', 'التصميم الدامج'],
+      kpis: [
+        { value: 'كبار السن', label: 'فئة مستهدفة حقيقية تُحلَّل احتياجاتها البصرية والحركية', src: 'نماذج الواجهات' },
+        { value: '7 حلول', label: 'وصول دامجة في الواجهات: تكبير الخط، قارئ صوتي، مساعد AI، أزرار كبيرة، ألوان لعمى الألوان، تباين عالٍ، أيقونات مشروحة', src: 'نماذج الواجهات' }
+      ],
+      sustainability: 'قالب الواجهات الأولية يتكرر مع كل فئة مستهدفة جديدة، ويُبنى عليه التطبيق في App Inventor.',
+      link: '',
+      images: ['wireframes-elderly-2.jpg', 'wireframes-elderly-1.jpg'],
+      tags: ['تحليل المتطلبات', 'Wireframes', 'كبار السن', 'تجربة المستخدم', 'مهارات التفكير العليا']
+    },
+    {
+      id: 'flowchart-differentiated-1448',
+      year: '1448',
+      title: 'مخططات سير العمل بالتعليم المتمايز: يدوي، ورقمي، وإثرائي',
+      subtitle: 'مهمة واحدة بثلاثة مستويات وثلاث طرق تنفيذ تناسب كل طالبة',
+      domain: 'learning',
+      type: 'innovation',
+      featured: false,
+      evalItems: ['e4', 'e8', 'e11'],
+      challenge:
+        'تحويل الكود إلى مخطط سير عمل يصعب على بعض الطالبات تجريدياً، بينما تحتاج الموهوبة تحدياً أعمق من المهمة نفسها.',
+      solution:
+        'لوحة مهام بثلاثة مستويات من إعداد المعلمة: الأول (مبتدئ) برنامج حساب مجموع الفترتين، والثاني (متوسط) برنامج حالة الإنجاز في منصة مدرستي بشرط، ' +
+        'والثالث (متقدم/موهوبات) برنامج نقاط التميز بقرار وحسابين.\n' +
+        'وتنفّذ كل طالبة بالطريقة التي تناسبها: مهاري يدوي بقص أشكال المخطط ولصقها في الدفتر للطالبة التي تتعلم باليد، ' +
+        'ورقمي على تطبيق draw.io، ونفّذت الطالبة الموهوبة المستوى الإثرائي.',
+      tech: ['Flowcharts', 'draw.io', 'تعليم متمايز', 'تعلم حركي'],
+      kpis: [
+        { value: '3 مستويات', label: 'مبتدئ، متوسط، متقدم للموهوبات', src: 'لوحة تحويل الكود إلى مخططات سير العمل' },
+        { value: '3 طرق', label: 'تنفيذ: يدوي بالقص واللصق، ورقمي على draw.io، وإثرائي', src: 'صور أعمال الطالبات' }
+      ],
+      sustainability: 'اللوحة نموذج يتكرر مع كل موضوع برمجي، وتختار الطالبة مستواها وطريقتها.',
+      link: '',
+      images: ['flowchart-3-levels.jpg', 'flowchart-handson.jpg', 'flowchart-drawio.jpg', 'code-to-flowchart.jpg'],
+      tags: ['مخططات سير العمل', 'تعليم متمايز', 'draw.io', 'تعلم حركي', 'الموهوبات']
     },
     {
       id: 'sdlc-review-app',
