@@ -279,6 +279,7 @@ const PORTFOLIO_DATA = {
         { label: 'التعلم بالمشاريع بأدوار محاسَبة', work: 'app-inventor-group-projects-1448', img: 'ai2-firstaid-home.jpg' },
         { label: 'التعليم المتمايز بثلاثة مستويات', work: 'innovation-exhibition-1448', img: 'flowchart-3-levels.jpg' },
         { label: 'المحاكاة: أردوينو على Wokwi', work: 'steam-arduino-1447', img: 'arduino-wokwi-blink.jpg' },
+        { label: 'درس تفاعلي: «بصمتي مسؤوليتي» (95 طالبة)', work: 'basmati-cyber-1448', img: 'basmati-lesson-screens.jpg' },
         { label: 'غرفة الهروب الرقمية', work: 'escape-rooms-ai2offline' }
       ] } ] },
       e5: { desc: 'الخطط العلاجية والإثرائية', groups: [
@@ -301,6 +302,7 @@ const PORTFOLIO_DATA = {
       e7: { desc: 'منصة مدرستي، الوسائل', groups: [ { evidence: [
         { label: 'درس عن بُعد بمدرستي وTeams', work: 'parents-remote-learning' },
         { label: 'اختبارات ببطاقات المسح', work: 'classroom-analytics-1448', img: 'plickers-saved-tests.jpg' },
+        { label: 'درس الأمن السيبراني التفاعلي من تصميم المعلمة', work: 'basmati-cyber-1448', img: 'basmati-program-report.jpg' },
         { label: 'تطبيق محطات SDLC من تصميم المعلمة', work: 'sdlc-review-app', img: 'sdlc-stations.jpg' },
         { label: 'منصة رعاية الموهوبات', work: 'mowheba-portal', img: 'gifted-platform-home.jpg' },
         { label: 'محاكاة الأردوينو', work: 'steam-arduino-1447', img: 'arduino-wokwi-blink.jpg' }
@@ -352,7 +354,7 @@ const PORTFOLIO_DATA = {
       { label: 'رسالة شكر من طالبة عبر جدار الأصوات', work: 'digital-stars-1448', img: 'digital-stars-wall.jpg' },
       { label: 'شهادة عمل تطوعي — 41 ساعة', work: '' }
     ],
-    initiatives: ['smart-permission', 'digital-stars-1448', 'mowheba-portal', 'reading-initiative-1447', 'national-day-hackathon-96', 'gifted-teachers-workshop-1448']
+    initiatives: ['basmati-cyber-1448', 'smart-permission', 'digital-stars-1448', 'mowheba-portal', 'reading-initiative-1447', 'national-day-hackathon-96', 'gifted-teachers-workshop-1448']
   },
 
   /* ───────────── الاستراتيجيات التدريسية ─────────────
@@ -365,7 +367,7 @@ const PORTFOLIO_DATA = {
     { name: 'التلعيب والتعلم باللعب', how: 'غرف هروب رقمية، ومنافسات فرق، ونقاط وأوسمة تحوّل المراجعة إلى تحدٍّ محفّز.',
       works: ['escape-rooms-ai2offline', 'game-based-pm-simulation', 'sdlc-review-app', 'classroom-environment-1448'] },
     { name: 'المحاكاة ولعب الأدوار', how: 'تمارس الطالبة المفهوم في موقف يشبه الواقع: فريق مشروع بأدوار مهنية، ودوائر أردوينو على محاكٍ، واختبار محاكٍ للأولمبياد.',
-      works: ['game-based-pm-simulation', 'steam-arduino-1447', 'nasmo-simulator'] },
+      works: ['game-based-pm-simulation', 'basmati-cyber-1448', 'steam-arduino-1447', 'nasmo-simulator'] },
     { name: 'التعلم بالمحطات', how: 'تدور الفرق على محطات تطبيقية لكل مرحلة من الوحدة ضمن حصة واحدة محددة الزمن.',
       works: ['sdlc-review-app'] },
     { name: 'التعليم المتمايز', how: 'تصنيف الطالبات حسب أنماط التعلم (VARK) ومستويات الأداء، ومواد ومهام تناسب كل فئة.',
@@ -622,6 +624,36 @@ const PORTFOLIO_DATA = {
       tags: ['الموهوبات', 'ورشة معلمات', 'مجتمع مهني', 'الإثراء', 'ضغط المنهج', 'الرصد الرقمي']
     },
     {
+      id: 'basmati-cyber-1448',
+      year: '1448',
+      title: 'برنامج «بصمتي مسؤوليتي»: الأمن السيبراني والبصمة الرقمية',
+      subtitle: 'درس تفاعلي رقمي من تصميم المعلمة لـ95 طالبة: تصنيف البصمة الرقمية، ومحاكاة جدار الحماية، ولوحة تكريم المتميزات',
+      domain: 'digital',
+      type: 'innovation',
+      featured: true,
+      headlineKpi: 0,
+      evalItems: ['e4', 'e5', 'e7', 'e8'],
+      challenge:
+        'مفاهيم الأمن السيبراني والبصمة الرقمية مجردة، وتعرضها الطالبات يومياً دون وعي بأثرها؛ والشرح النظري وحده لا يبني قرار الحماية الصحيح.',
+      solution:
+        'تنفيذ برنامج «بصمتي مسؤوليتي» (1448/5/18) بدرس تفاعلي رقمي من تصميم المعلمة، فيه:\n' +
+        '• تصنيف البصمة الرقمية إلى نشطة (Active) وغير نشطة (Passive) بأمثلة من حياة الطالبة، وتطبيق للتصنيف الفوري.\n' +
+        '• محاكاة جدار الحماية ومكافح الفيروسات: تقرر الطالبة حظر الطلب أو السماح به، فتمارس التفكير الناقد واتخاذ القرار الآمن.\n' +
+        '• مؤقت للحصة، ولوحة تكريم للطالبات المتميزات برسالة شكر من المعلمة.\n' +
+        'وانتهى البرنامج بعروض مشاريع ومنتج رقمي ومعرض، ووُثّق في تقرير معتمد بختم المدرسة وتوقيع المديرة.',
+      tech: ['درس تفاعلي رقمي', 'محاكاة', 'Google Sites', 'تلعيب'],
+      kpis: [
+        { value: '95', label: 'طالبة شاركت في البرنامج', src: 'تقرير برنامج «بصمتي مسؤوليتي» المعتمد (1448/5/18)' },
+        { value: '7', label: 'طالبات موهوبات شاركن', src: 'تقرير البرنامج المعتمد' },
+        { value: '3', label: 'مخرجات: عروض مشاريع، ومنتج رقمي، ومعرض', src: 'تقرير البرنامج المعتمد' },
+        { value: '100%', label: 'متوسط فصل ثالث/1 في تقويم الوحدة اللاحق (من 77.8% في الاختبار الأول)', src: 'تقرير قياس الأثر — وحدة الأمن السيبراني' }
+      ],
+      sustainability: 'الدرس منشور رقمياً ويُعاد مع كل دفعة، وفرصة التحسين المسجلة في التقرير: تصميم مزيد من المنصات التفاعلية المصغّرة المتكاملة مع المنهج.',
+      link: '',
+      images: ['basmati-program-report.jpg', 'basmati-lesson-screens.jpg'],
+      tags: ['الأمن السيبراني', 'البصمة الرقمية', 'درس تفاعلي', 'محاكاة', 'الموهوبات']
+    },
+    {
       id: 'learning-planning-1448',
       year: '1448',
       title: 'التخطيط للتعلم: توزيع المنهج والخطط الأسبوعية وخطط الدروس',
@@ -709,7 +741,7 @@ const PORTFOLIO_DATA = {
       subtitle: 'تصميم تحدٍّ تقني وطني يقود الطالبات من الفكرة إلى نموذج أولي مخطط ومُدار ومعروض باحتراف',
       domain: 'gifted',
       type: 'capacity',
-      featured: true,
+      featured: false,
       evalItems: ['e4', 'e5', 'e11'],
       challenge:
         'الحاجة إلى نقل الطالبات من مرحلة الفكرة إلى مشروع تقني مكتمل الأركان يخدم الهوية الوطنية، ' +
