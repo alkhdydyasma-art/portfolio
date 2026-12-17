@@ -34,7 +34,7 @@
       <nav class="header-nav" id="header-nav" aria-label="أقسام الملف">
         <a href="#impact" data-nav="impact">الأعمال</a>
         <a href="#strategies" data-nav="strategies">الاستراتيجيات</a>
-        <a href="#performance" data-nav="performance">التقييم والتطوير</a>
+        <a href="#performance" data-nav="performance">ملف الإنجاز</a>
         <a href="#archive" data-nav="archive">الأرشيف</a>
       </nav>
       <a class="btn btn-accent btn-sm btn-summary" href="summary.html">الملخص التنفيذي</a>
@@ -115,24 +115,28 @@
     <section class="view" id="view-performance" data-view-panel="performance" hidden>
       <div class="container">
         <header class="section-head">
-          <p class="eyebrow">الأداء الوظيفي</p>
-          <h2>ربط الأعمال ببنود التقييم الوظيفي</h2>
-          <p class="lead">لكل بند شاهد مباشر يمكن فتحه والاطلاع على تفاصيله ولقطاته الموثقة.</p>
+          <p class="eyebrow">ملف الإنجاز المهني</p>
+          <h2>ملف الإنجاز وفق نموذج المدرسة</h2>
+          <p class="lead">بنفس ترتيب «متطلبات ملف الإنجاز المهني للمعلمة»: البيانات العامة، ثم عناصر تقويم الأداء الوظيفي الأحد عشر، ثم الإضافات. اضغط أي شاهد لفتح تفاصيله.</p>
         </header>
-        <div id="eval-coverage"></div>
-        <div class="eval-matrix" id="eval-matrix"></div>
+        <nav class="af-index" id="af-index" aria-label="فهرس ملف الإنجاز"></nav>
+        <div id="af-general"></div>
+        <div id="af-items"></div>
+        <div id="eval-coverage" hidden></div>
+        <div id="eval-matrix" hidden></div>
 
-        <header class="section-head section-head-sub">
-          <p class="eyebrow">التطوير المهني</p>
-          <h2>السجل التراكمي للتطوير المهني</h2>
-        </header>
+        <section class="af-part" id="af-additions">
+          <h3 class="af-part-title"><span>ثالثاً</span>الإضافات</h3>
+          <h4 class="af-sub" id="af-pd"><b>1</b>التطوير المهني — الدورات، ومنها الإلزامية في منصة أبعاد</h4>
         <div id="pd-record"></div>
 
-        <header class="section-head section-head-sub" id="credentials">
-          <p class="eyebrow">الاعتمادات</p>
-          <h2>الاعتمادات والشهادات المهنية</h2>
-        </header>
-        <div class="cert-grid" id="cert-list"></div>
+          <h4 class="af-sub" id="af-thanks-h"><b>2</b>شهادات الشكر والتقدير</h4>
+          <div class="af-evs" id="af-thanks"></div>
+          <h4 class="af-sub" id="af-init-h"><b>3</b>المبادرات والمشاركات</h4>
+          <div class="af-evs" id="af-initiatives"></div>
+          <h4 class="af-sub" id="credentials"><b>+</b>الاعتمادات والشهادات المهنية</h4>
+          <div class="cert-grid" id="cert-list"></div>
+        </section>
       </div>
     </section>
 

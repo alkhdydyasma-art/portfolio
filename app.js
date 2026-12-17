@@ -478,8 +478,68 @@
       </article>`).join('') : emptyHTML('لا توجد استراتيجيات مرتبطة بالتصفية الحالية.');
   }
 
+  /* ───────── ملف الإنجاز وفق نموذج المدرسة ───────── */
+  const AF = DATA.achievementFile || null;
+  function afEvidenceHTML(e) {
+    const w = e.work ? workMap.get(e.work) : null;
+    const thumb = w && e.img
+      ? `<img src="${esc(assetPath(w, e.img))}" alt="" loading="lazy" decoding="async">`
+      : `<span class="af-noimg" aria-hidden="true">${ICONS.check}</span>`;
+    const meta = w ? `<small>${esc(w.title)} · ${esc(yearLabel(w.year))}</small>` : '<small>شهادة محفوظة لدى المعلمة</small>';
+    const inner = `<span class="af-thumb">${thumb}</span><span class="af-txt"><b>${esc(e.label)}</b>${meta}</span>`;
+    return w ? `<button type="button" class="af-ev" data-open="${esc(w.id)}">${inner}</button>` : `<div class="af-ev is-static">${inner}</div>`;
+  }
+  function renderAchievement() {
+    if (!AF) return;
+    const items = AF.items || {};
+    const lic = certs.find((c) => /رخصة/.test(c.kind || ''));
+    const idx = [`<a href="#performance" data-af-jump="af-general">أولاً: البيانات العامة</a>`]
+      .concat(evalItems.map((e, i) => `<a href="#performance" data-af-jump="af-${esc(e.id)}"><b>${i + 1}</b>${esc(e.label)}</a>`))
+      .concat([`<a href="#performance" data-af-jump="af-additions">ثالثاً: الإضافات</a>`]);
+    $('#af-index').innerHTML = idx.join('');
+
+    const role = (profile.roles || [])[0] || '';
+    $('#af-general').innerHTML = `<section class="af-part" id="af-general-part">
+      <h3 class="af-part-title"><span>أولاً</span>البيانات العامة</h3>
+      <div class="af-gen">
+        <div class="af-card"><h4><b>1</b>الغلاف والسيرة الذاتية</h4>
+          <p class="af-name">${esc(profile.fullName || '')}</p>
+          <ul><li>${esc(profile.qualification || '')}</li>${profile.experience ? `<li>${esc(profile.experience)}</li>` : ''}${role ? `<li>${esc(role)}</li>` : ''}</ul></div>
+        <div class="af-card"><h4><b>2</b>الرؤية والرسالة الشخصية</h4>
+          <p><b>رؤيتي:</b> ${esc(AF.vision || '')}</p><p><b>رسالتي:</b> ${esc(AF.mission || '')}</p></div>
+        <div class="af-card"><h4><b>3</b>الرخصة المهنية والمؤهلات</h4>
+          <ul>${lic ? `<li>${esc(lic.title)}${lic.score ? ` — الدرجة ${esc(lic.score)}` : ''}</li><li>${esc(lic.issuer || '')}</li>` : ''}<li>${esc(profile.qualification || '')}</li>
+          <li><a href="#performance" data-af-jump="credentials">الاعتمادات والشهادات المهنية (${certs.length})</a></li></ul></div>
+        <div class="af-card"><h4><b>4</b>التكاليف</h4>
+          <ul>${(AF.assignments || []).map((a) => `<li>${esc(a)}</li>`).join('')}</ul></div>
+      </div>
+    </section>`;
+
+    $('#af-items').innerHTML = `<section class="af-part">
+      <h3 class="af-part-title"><span>ثانياً</span>الشواهد وفق عناصر تقويم الأداء الوظيفي</h3>
+      ${evalItems.map((e, i) => {
+        const it = items[e.id] || { groups: [] };
+        const n = (it.groups || []).reduce((a, g) => a + (g.evidence || []).length, 0);
+        return `<article class="af-item" id="af-${esc(e.id)}">
+          <header class="af-item-head"><span class="af-no">${i + 1}</span>
+            <div><h4>${esc(e.label)}</h4>${it.desc ? `<p>${esc(it.desc)}</p>` : ''}</div>
+            <span class="af-count">${n} شاهد</span></header>
+          ${(it.groups || []).map((g) => `${g.label ? `<p class="af-group">${esc(g.label)}</p>` : ''}
+            <div class="af-evs">${(g.evidence || []).map(afEvidenceHTML).join('')}</div>`).join('')}
+        </article>`;
+      }).join('')}
+    </section>`;
+
+    $('#af-thanks').innerHTML = (AF.thanks || []).map(afEvidenceHTML).join('');
+    $('#af-initiatives').innerHTML = (AF.initiatives || []).map((id) => {
+      const w = workMap.get(id); if (!w) return '';
+      return afEvidenceHTML({ label: w.title, work: id, img: (w.images || [])[0] });
+    }).join('');
+  }
+
   /* ───────── الوضع ٢: الأداء الوظيفي والتطوير المهني ───────── */
   function renderPerformance(list) {
+    renderAchievement();
     const covered = evalItems.filter((e) => list.some((w) => (w.evalItems || []).includes(e.id))).length;
     const pct = evalItems.length ? Math.round((covered / evalItems.length) * 100) : 0;
     $('#eval-coverage').innerHTML = evalItems.length ? `<div class="coverage">
@@ -871,6 +931,14 @@
 
   /* ───────── الأحداث ───────── */
   function bindEvents() {
+    document.addEventListener('click', (e) => {
+      const j = e.target.closest('[data-af-jump]');
+      if (j) {
+        e.preventDefault();
+        const t = document.getElementById(j.dataset.afJump);
+        if (t) t.scrollIntoView({ behavior: reducedMotion ? 'auto' : 'smooth', block: 'start' });
+      }
+    });
     document.addEventListener('click', (e) => {
       const a = e.target.closest('[data-nav]');
       if (!a) return;

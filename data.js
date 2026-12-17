@@ -237,6 +237,124 @@ const PORTFOLIO_DATA = {
     { id: 'e11', label: 'تنوع أساليب التقويم' }
   ],
 
+  /* ───────────── ملف الإنجاز وفق نموذج المدرسة ─────────────
+     يُعرض في قسم «ملف الإنجاز» بنفس ترتيب «متطلبات ملف الإنجاز المهني للمعلمة».
+     الشاهد: { label: 'وصف الشاهد', work: 'معرّف العمل', img: 'اسم الصورة من مجلد سنة العمل' } */
+  achievementFile: {
+    vision: 'متعلمة رقمية مبدعة، تبتكر حلولاً تقنية تخدم مجتمعها بقيم راسخة.',
+    mission: 'أصمّم تجارب تعلم رقمية متمايزة، أقيس أثرها بالبيانات، وأبني فيها القيم والقيادة، بشراكة مع الأسرة والمجتمع المهني.',
+    assignments: [
+      'تدريس التقنية الرقمية 3 لأربعة فصول من الصف الثالث الثانوي (3/1 – 3/4)',
+      'منسقة رعاية الموهوبات بالمدرسة',
+      'المتوسطة الثانية والثانوية الحادية عشرة بالمبرز — الأحساء'
+    ],
+    items: {
+      e1: { desc: 'الانضباط، المناوبة، تنفيذ التكاليف', groups: [ { evidence: [
+        { label: 'توزيع المنهج معتمد من المديرة', work: 'learning-planning-1448', img: 'curriculum-distribution.jpg' },
+        { label: 'رصد الدرجات في وقتها بتوزيع المادة', work: 'classroom-analytics-1448', img: 'grade-distribution.jpg' },
+        { label: 'تقرير الحضور اليومي للفصل', work: 'classroom-analytics-1448', img: 'attendance-report.jpg' },
+        { label: 'تنفيذ تكليف تنسيق الموهوبات', work: 'gifted-program-1448' },
+        { label: 'سجل المتابعة اليومية للمهام', work: 'daily-follow-up-record-1447', img: 'daily-follow-up.jpg' },
+        { label: 'ورشة الالتزام — برنامج إلزامي (أبعاد)', work: '' }
+      ] } ] },
+      e2: { desc: 'مجتمعات التعلم، تبادل الزيارات، الدروس التطبيقية', groups: [
+        { label: 'مجتمعات التعلم المهنية', evidence: [
+          { label: 'جلسة «دليل الاختبارات» نفّذتها المعلمة', work: 'plc-peer-visits-1448', img: 'plc-session-report.jpg' } ] },
+        { label: 'تبادل الزيارات', evidence: [
+          { label: 'استمارة زيارة متبادلة (درس إنشاء المخطط)', work: 'plc-peer-visits-1448', img: 'peer-visit-form.jpg' } ] },
+        { label: 'ورش للمعلمات', evidence: [
+          { label: 'ورشة «كيف تكتشفين الموهوبات؟» — 9 معلمات', work: 'gifted-teachers-workshop-1448', img: 'gifted-workshop-poster.jpg' },
+          { label: 'كشف حضور الورشة المعتمد', work: 'gifted-teachers-workshop-1448', img: 'gifted-workshop-attendance.jpg' },
+          { label: 'ورشة تصميم الاختبارات بالذكاء الاصطناعي', work: 'ai-websites-workshops' } ] }
+      ] },
+      e3: { desc: 'التواصل، إشعارات المستوى', groups: [ { evidence: [
+        { label: 'تقارير مستوى ورسائل متابعة عبر مدرستي', work: 'parents-remote-learning', img: 'parent-level-reports.jpg' },
+        { label: 'تعهد الطالبة: 18 من 18 أكملن الواجبات', work: 'parents-remote-learning', img: 'student-pledge-form.jpg' },
+        { label: 'منصة «نجوم التقنية الرقمية» للشراكة', work: 'digital-stars-1448', img: 'digital-stars-wall.jpg' },
+        { label: 'مبادرة سجل الاستئذان لأولياء الأمور', work: 'smart-permission', img: 'permission-initiative-report.jpg' }
+      ] } ] },
+      e4: { desc: 'التنويع في استراتيجيات التدريس (التفصيل في قسم «الاستراتيجيات»)', groups: [ { evidence: [
+        { label: 'التعلم بالمحطات', work: 'sdlc-review-app', img: 'sdlc-stations.jpg' },
+        { label: 'التعلم باللعب ولعب الأدوار', work: 'game-based-pm-simulation', img: 'play-learning-report.jpg' },
+        { label: 'التعلم بالمشاريع بأدوار محاسَبة', work: 'app-inventor-group-projects-1448', img: 'ai2-firstaid-home.jpg' },
+        { label: 'التعليم المتمايز بثلاثة مستويات', work: 'innovation-exhibition-1448', img: 'flowchart-3-levels.jpg' },
+        { label: 'المحاكاة: أردوينو على Wokwi', work: 'steam-arduino-1447', img: 'arduino-wokwi-blink.jpg' },
+        { label: 'غرفة الهروب الرقمية', work: 'escape-rooms-ai2offline' }
+      ] } ] },
+      e5: { desc: 'الخطط العلاجية والإثرائية', groups: [
+        { label: 'قياس الأثر', evidence: [
+          { label: 'حجم أثر 1.48: من 77.8% إلى 100%', work: 'results-analysis-1448', img: 'impact-report-cyber.jpg' } ] },
+        { label: 'علاجي', evidence: [
+          { label: 'بطاقة التمكين: 3 من 5 إلى «متقدم»', work: 'results-analysis-1448', img: 'empowerment-card.jpg' } ] },
+        { label: 'إثرائي', evidence: [
+          { label: 'خطة إثرائية جماعية لـ11 طالبة', work: 'results-analysis-1448', img: 'enrichment-plan.jpg' },
+          { label: 'لوحة تصدر مدرستي: 32 طالبة', work: 'classroom-environment-1448', img: 'madrasati-leaderboard.jpg' } ] },
+        { label: 'النتائج', evidence: [
+          { label: 'نتائج 1447: 102 طالبة، 0 رسوب', work: 'results-analysis-1447', img: 'results-1447-summary.jpg' } ] }
+      ] },
+      e6: { desc: 'توزيع المنهج، التحضير', groups: [ { evidence: [
+        { label: 'توزيع المنهج — 19 أسبوعاً', work: 'learning-planning-1448', img: 'curriculum-distribution.jpg' },
+        { label: 'الخطة الأسبوعية (الأسبوع السادس)', work: 'learning-planning-1448', img: 'weekly-plan-6.jpg' },
+        { label: 'خطة درس محطات SDLC', work: 'learning-planning-1448', img: 'sdlc-lesson-plan.jpg' },
+        { label: 'عرض درس «رحلتنا في عالم التطبيقات»', work: 'learning-planning-1448', img: 'ai2-lesson-slide-03.jpg' }
+      ] } ] },
+      e7: { desc: 'منصة مدرستي، الوسائل', groups: [ { evidence: [
+        { label: 'درس عن بُعد بمدرستي وTeams', work: 'parents-remote-learning' },
+        { label: 'اختبارات ببطاقات المسح', work: 'classroom-analytics-1448', img: 'plickers-saved-tests.jpg' },
+        { label: 'تطبيق محطات SDLC من تصميم المعلمة', work: 'sdlc-review-app', img: 'sdlc-stations.jpg' },
+        { label: 'منصة رعاية الموهوبات', work: 'mowheba-portal', img: 'gifted-platform-home.jpg' },
+        { label: 'محاكاة الأردوينو', work: 'steam-arduino-1447', img: 'arduino-wokwi-blink.jpg' }
+      ] } ] },
+      e8: { desc: 'التحفيز، مراعاة الفروق الفردية', groups: [ { evidence: [
+        { label: 'ميثاق الانضباط والتفاعل الإيجابي', work: 'classroom-environment-1448', img: 'charter.jpg' },
+        { label: 'حائط الطالبات المتميزات', work: 'sdlc-review-app', img: 'sdlc-motivation-wall.jpg' },
+        { label: 'لوحة تصدر منصة مدرستي', work: 'classroom-environment-1448', img: 'madrasati-leaderboard.jpg' },
+        { label: 'مهام متدرجة بثلاثة مستويات', work: 'innovation-exhibition-1448', img: 'flowchart-3-levels.jpg' },
+        { label: 'تعليم متمايز حسب أنماط التعلم (VARK)', work: 'web-design-differentiated-1447', img: 'vark-visual-css.jpg' }
+      ] } ] },
+      e9: { desc: 'قواعد الصف، ضبط السلوك', groups: [ { evidence: [
+        { label: 'ميثاق الانضباط (قواعد الصف)', work: 'classroom-environment-1448', img: 'charter.jpg' },
+        { label: 'رصد المشاركة والانضباط مباشرة', work: 'classroom-analytics-1448', img: 'plickers-grading.jpg' },
+        { label: 'تقرير إحصائي: مشاركة 96%', work: 'classroom-analytics-1448', img: 'class-report-stats.jpg' },
+        { label: 'المنظومة التربوية: القيم والقيادة', work: 'values-framework-1448' }
+      ] } ] },
+      e10: { desc: 'الاختبارات التشخيصية، تحليل النتائج', groups: [ { evidence: [
+        { label: 'الاختبار التشخيصي', work: 'results-analysis-1448', img: 'diagnostic-test.jpg' },
+        { label: 'تحليل قبلي وبعدي (قياس الأثر)', work: 'results-analysis-1448', img: 'impact-report-cyber.jpg' },
+        { label: 'تقرير إحصائي للفصل', work: 'classroom-analytics-1448', img: 'class-report-stats.jpg' },
+        { label: 'توزيع التقديرات 1447', work: 'results-analysis-1447', img: 'results-1447-chart.jpg' },
+        { label: 'تحليل المهارات بسلّم التقدير', work: 'practical-rubric-tracker-1447', img: 'rubric-tracker-chart.jpg' }
+      ] } ] },
+      e11: { desc: 'اختبارات، مشاريع، ملفات إنجاز', groups: [
+        { label: 'تقويم تشخيصي (قبلي)', evidence: [
+          { label: 'اختبار تشخيصي في بداية الوحدة', work: 'results-analysis-1448', img: 'diagnostic-test.jpg' } ] },
+        { label: 'تقويم تكويني', evidence: [
+          { label: 'اختبارات لحظية ببطاقات المسح', work: 'classroom-analytics-1448', img: 'plickers-saved-tests.jpg' },
+          { label: 'اختبار تفاعلي بمحطات ومؤقت', work: 'game-based-pm-simulation', img: 'pm-review-quiz.jpg' },
+          { label: 'نقاط وتغذية راجعة في كل محطة', work: 'sdlc-review-app', img: 'sdlc-stations.jpg' } ] },
+        { label: 'تقويم أدائي (عملي)', evidence: [
+          { label: 'سلّم تقدير للاختبار العملي', work: 'practical-rubric-tracker-1447', img: 'rubric-tracker-table.jpg' },
+          { label: 'مهمة تطبيقية على Wokwi', work: 'steam-arduino-1447', img: 'arduino-wokwi-blink.jpg' } ] },
+        { label: 'تقويم المشاريع', evidence: [
+          { label: 'بطاقة تقييم: 4 مشتركة + 6 فردية', work: 'app-inventor-group-projects-1448', img: 'ai2-firstaid-home.jpg' },
+          { label: 'تحكيم نماذج ريادية', work: 'riyadi-entrepreneurship-1447' } ] },
+        { label: 'تقويم متمايز', evidence: [
+          { label: 'مهام بثلاثة مستويات (مبتدئ، متوسط، متقدم)', work: 'innovation-exhibition-1448', img: 'flowchart-3-levels.jpg' } ] },
+        { label: 'تقويم ختامي وقياس الأثر', evidence: [
+          { label: 'مقارنة قبلي وبعدي: حجم أثر 1.48', work: 'results-analysis-1448', img: 'impact-report-cyber.jpg' },
+          { label: 'اختبار محاكٍ لأولمبياد نسمو', work: 'nasmo-simulator' } ] },
+        { label: 'تقويم ذاتي وتأملي', evidence: [
+          { label: 'انطباعات الطالبات بعد المراجعة', work: 'sdlc-review-app', img: 'sdlc-motivation-wall.jpg' } ] }
+      ] }
+    },
+    thanks: [
+      { label: 'شكر وتقدير — قسم الموهوبين بتعليم الأحساء (أولمبياد الموهبة)', work: 'nasmo-simulator', img: 'olympiad-thanks.jpg' },
+      { label: 'رسالة شكر من طالبة عبر جدار الأصوات', work: 'digital-stars-1448', img: 'digital-stars-wall.jpg' },
+      { label: 'شهادة عمل تطوعي — 41 ساعة', work: '' }
+    ],
+    initiatives: ['smart-permission', 'digital-stars-1448', 'mowheba-portal', 'reading-initiative-1447', 'national-day-hackathon-96', 'gifted-teachers-workshop-1448']
+  },
+
   /* ───────────── الاستراتيجيات التدريسية ─────────────
      كل استراتيجية مرتبطة بالأعمال التي طُبّقت فيها فعلاً (works = معرّفات الأعمال). */
   strategies: [
