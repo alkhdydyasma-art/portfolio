@@ -246,6 +246,7 @@ const PORTFOLIO_DATA = {
     assignments: [
       'تدريس التقنية الرقمية 3 لأربعة فصول من الصف الثالث الثانوي (3/1 – 3/4)',
       'منسقة رعاية الموهوبات بالمدرسة',
+      'رائدة صف: متابعة السلوك المتميز للطالبات',
       'المتوسطة الثانية والثانوية الحادية عشرة بالمبرز — الأحساء'
     ],
     items: {
@@ -254,6 +255,7 @@ const PORTFOLIO_DATA = {
         { label: 'رصد الدرجات في وقتها بتوزيع المادة', work: 'classroom-analytics-1448', img: 'grade-distribution.jpg' },
         { label: 'تقرير الحضور اليومي للفصل', work: 'classroom-analytics-1448', img: 'attendance-report.jpg' },
         { label: 'تنفيذ تكليف تنسيق الموهوبات', work: 'gifted-program-1448' },
+        { label: 'تكليف ريادة الصف ومتابعة السلوك المتميز للطالبات', work: '', note: 'تكليف مدرسي — 1448هـ' },
         { label: 'سجل المتابعة اليومية للمهام', work: 'daily-follow-up-record-1447', img: 'daily-follow-up.jpg' },
         { label: 'ورشة الالتزام — برنامج إلزامي (أبعاد)', work: '' }
       ] } ] },
@@ -319,7 +321,9 @@ const PORTFOLIO_DATA = {
         { label: 'ميثاق الانضباط (قواعد الصف)', work: 'classroom-environment-1448', img: 'charter.jpg' },
         { label: 'رصد المشاركة والانضباط مباشرة', work: 'classroom-analytics-1448', img: 'plickers-grading.jpg' },
         { label: 'تقرير إحصائي: مشاركة 96%', work: 'classroom-analytics-1448', img: 'class-report-stats.jpg' },
-        { label: 'المنظومة التربوية: القيم والقيادة', work: 'values-framework-1448' }
+        { label: 'المنظومة التربوية: القيم والقيادة', work: 'values-framework-1448' },
+        { label: 'ريادة الصف: متابعة السلوك المتميز', work: '', note: 'تكليف مدرسي — 1448هـ' },
+        { label: '«صندوق العطاء الصامت» داخل الصف', work: 'silent-giving-box-1448' }
       ] } ] },
       e10: { desc: 'الاختبارات التشخيصية، تحليل النتائج', groups: [ { evidence: [
         { label: 'الاختبار التشخيصي', work: 'results-analysis-1448', img: 'diagnostic-test.jpg' },
@@ -356,7 +360,7 @@ const PORTFOLIO_DATA = {
       { label: 'رسالة شكر من طالبة عبر جدار الأصوات', work: 'digital-stars-1448', img: 'digital-stars-wall.jpg' },
       { label: 'شهادة عمل تطوعي — 41 ساعة', work: '' }
     ],
-    initiatives: ['basmati-cyber-1448', 'smart-permission', 'digital-stars-1448', 'mowheba-portal', 'reading-initiative-1447', 'national-day-hackathon-96', 'gifted-teachers-workshop-1448']
+    initiatives: ['basmati-cyber-1448', 'silent-giving-box-1448', 'smart-permission', 'digital-stars-1448', 'mowheba-portal', 'reading-initiative-1447', 'national-day-hackathon-96', 'gifted-teachers-workshop-1448']
   },
 
   /* ───────────── الاستراتيجيات التدريسية ─────────────
@@ -685,6 +689,31 @@ const PORTFOLIO_DATA = {
       link: 'https://www.meeem.ai/p/9b07f2263c3f34933e0f/',
       images: ['mastery-map.jpg', 'mastery-support-mode.jpg', 'mastery-enrichment.jpg'],
       tags: ['مهمة أدائية', 'تعليم دامج', 'صعوبات التعلم', 'الموهوبات', 'App Inventor', 'تقويم تكويني']
+    },
+    {
+      id: 'silent-giving-box-1448',
+      year: '1448',
+      title: 'مبادرة «صندوق العطاء الصامت» داخل الصف',
+      subtitle: 'فكرة تطوعية تنفذها الطالبات: صندوق أدوات مدرسية تتبرع فيه من لا تحتاج، وتأخذ منه المحتاجة دون أن يعرفها أحد',
+      domain: 'values',
+      type: 'ventures',
+      featured: false,
+      evalItems: ['e8', 'e9'],
+      challenge:
+        'بعض الطالبات يحتجن أدوات مدرسية ولا يطلبنها حياءً، والمساعدة العلنية قد تجرح كرامة المحتاجة حتى لو كانت النية حسنة.',
+      solution:
+        'مبادرة تطوعية داخل الصف ضمن ريادة الفصل: صندوق ثابت تضع فيه الطالبة التي لا تحتاج أدواتها الزائدة (أقلام، دفاتر، أدوات هندسية…)، ' +
+        'وتأخذ منه أي طالبة ما تحتاجه بهدوء، دون سؤال ولا تسجيل اسم.\n' +
+        'تبني المبادرة قيم العطاء الخفي والإيثار والتكافل، وتحفظ كرامة الزميلة المحتاجة.',
+      tech: ['عمل تطوعي', 'قيم', 'ريادة الصف'],
+      kpis: [
+        { value: 'قيد التنفيذ', label: 'فكرة تطوعية تنفذها طالبات الفصل' },
+        { value: 'بلا أسماء', label: 'الأخذ من الصندوق دون سؤال ولا تسجيل' }
+      ],
+      sustainability: 'الصندوق ثابت في الصف، وتتولى الطالبات تجديده كل فصل دراسي.',
+      link: '',
+      images: [],
+      tags: ['تطوع', 'قيم', 'التكافل', 'كرامة', 'ريادة الصف']
     },
     {
       id: 'learning-planning-1448',

@@ -485,7 +485,7 @@
     const thumb = w && e.img
       ? `<img src="${esc(assetPath(w, e.img))}" alt="" loading="lazy" decoding="async">`
       : `<span class="af-noimg" aria-hidden="true">${ICONS.check}</span>`;
-    const meta = w ? `<small>${esc(w.title)} · ${esc(yearLabel(w.year))}</small>` : '<small>شهادة محفوظة لدى المعلمة</small>';
+    const meta = w ? `<small>${esc(w.title)} · ${esc(yearLabel(w.year))}</small>` : `<small>${esc(e.note || 'شهادة محفوظة لدى المعلمة')}</small>`;
     const inner = `<span class="af-thumb">${thumb}</span><span class="af-txt"><b>${esc(e.label)}</b>${meta}</span>`;
     return w ? `<button type="button" class="af-ev" data-open="${esc(w.id)}">${inner}</button>` : `<div class="af-ev is-static">${inner}</div>`;
   }
