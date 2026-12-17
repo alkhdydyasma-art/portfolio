@@ -657,8 +657,10 @@
     if (!w) return;
     const imgs = (w.images || []).filter(Boolean);
     const evals = (w.evalItems || []).map((e) => evalMap.get(e)).filter(Boolean);
-    const linkHTML = w.link
-      ? `<p><a class="btn btn-accent btn-sm" href="${esc(w.link)}" target="_blank" rel="noopener">${ICONS.link}<span>المعاينة الحية</span></a></p>`
+    const docsHTML = (w.docs || []).map((d) =>
+      `<a class="btn btn-ghost btn-sm" href="${esc(d.href)}" target="_blank" rel="noopener">${ICONS.link}<span>${esc(d.label)}</span></a>`).join(' ');
+    const linkHTML = (w.link || docsHTML)
+      ? `<p class="work-links">${w.link ? `<a class="btn btn-accent btn-sm" href="${esc(w.link)}" target="_blank" rel="noopener">${ICONS.link}<span>المعاينة الحية</span></a>` : ''} ${docsHTML}</p>`
       : '';
     const galleryHTML = imgs.length
       ? `<div class="w-gallery">${sliderHTML(w, imgs, 'full', 'لم تُرفع لقطات الشاشة بعد')}</div>
@@ -691,7 +693,7 @@
           ${linkHTML}
           ${videosOf(w).length ? `<p class="muted small">مقاطع الفيديو معروضة أعلى النافذة (${videosOf(w).length}).</p>` : ''}
           ${imgs.length ? `<p class="muted small">لقطات الشاهد معروضة في المستعرض أعلى النافذة (${imgs.length}).</p>` : ''}
-          ${!w.sustainability && !w.link && !imgs.length ? '<p class="muted">تُضاف الشواهد والروابط عند توفرها.</p>' : ''}
+          ${!w.sustainability && !w.link && !(w.docs || []).length && !imgs.length ? '<p class="muted">تُضاف الشواهد والروابط عند توفرها.</p>' : ''}
         </div></li>
       </ol>
       ${evals.length ? `<section class="w-evals"><h3>بنود التقييم الوظيفي المرتبطة</h3><div class="meta">${evals.map((e) => `<span class="badge">${esc(e.label)}</span>`).join('')}</div></section>` : ''}

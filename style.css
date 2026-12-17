@@ -908,3 +908,4 @@ button.ev:hover { box-shadow: var(--shadow); transform: translateY(-2px); }
 .w-video figcaption { padding: 8px 12px; font-size: .82rem; color: rgba(255, 255, 255, .85); background: #0F2942; }
 @media print { .w-videos, .vid-badge { display: none !important; } }
 .w-videos.is-multi { align-items: start; }
+.work-links { display: flex; flex-wrap: wrap; gap: 8px; }

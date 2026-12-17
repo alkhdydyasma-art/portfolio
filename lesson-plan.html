@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>خطة درس: مراجعة دورة حياة تطوير الأنظمة بالمحطات | أسماء الخديدي</title>
+  <meta name="robots" content="noindex">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root { --navy:#0F2942; --em:#0D9488; --em-d:#0B7A70; --em-s:#E6F5F3; --muted:#5A6776; --line:#E2E7ED; }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: #EEF1F4; font-family: 'IBM Plex Sans Arabic', system-ui, Tahoma, sans-serif; color: #1C2733; font-size: 10pt; line-height: 1.55; }
+    .bar { max-width: 210mm; margin: 16px auto 0; display: flex; gap: 8px; }
+    .bar a, .bar button { font: inherit; font-size: 13px; font-weight: 600; padding: 8px 16px; border-radius: 999px; border: 1px solid #CDD5DF; background: #fff; color: var(--navy); cursor: pointer; text-decoration: none; }
+    .bar button { background: var(--navy); color: #fff; border-color: var(--navy); }
+    .page { width: 210mm; min-height: 297mm; margin: 12px auto 24px; background: #fff; padding: 11mm 13mm 9mm; box-shadow: 0 10px 40px -20px rgba(15,41,66,.4); }
+    header { display: flex; justify-content: space-between; align-items: flex-start; gap: 16px; border-bottom: 3px solid var(--navy); padding-bottom: 8px; }
+    .gov { font-size: 9pt; color: var(--muted); line-height: 1.6; }
+    .gov b { color: var(--navy); }
+    h1 { margin: 0; color: var(--navy); font-size: 16pt; line-height: 1.3; text-align: left; }
+    h1 small { display: block; font-size: 9.5pt; color: var(--em-d); font-weight: 600; }
+    .meta { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; margin-top: 9px; }
+    .meta div { border: 1px solid var(--line); border-radius: 6px; padding: 5px 8px; font-size: 8.8pt; }
+    .meta b { display: block; color: var(--muted); font-weight: 500; font-size: 7.8pt; }
+    h2 { font-size: 10.8pt; color: var(--navy); margin: 11px 0 5px; display: flex; align-items: center; gap: 8px; }
+    h2::before { content: ''; width: 14px; height: 3px; background: var(--em); border-radius: 2px; }
+    ol, ul { margin: 0; padding-inline-start: 18px; }
+    li { margin: 1px 0; }
+    .two { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+    .chips { display: flex; flex-wrap: wrap; gap: 5px; }
+    .chips span { font-size: 8.6pt; border: 1px solid var(--line); background: var(--em-s); color: var(--em-d); border-radius: 999px; padding: 2px 10px; font-weight: 600; }
+    table { width: 100%; border-collapse: collapse; font-size: 8.9pt; }
+    th { background: #F3F6F9; color: var(--navy); text-align: right; font-weight: 600; padding: 4px 7px; border-bottom: 1px solid var(--line); }
+    td { padding: 4px 7px; border-bottom: 1px solid var(--line); vertical-align: top; }
+    td.t { white-space: nowrap; color: var(--em-d); font-weight: 700; }
+    td.s { color: var(--muted); }
+    .note { margin-top: 8px; font-size: 8.5pt; color: var(--muted); }
+    .sign { display: flex; justify-content: space-between; margin-top: 14px; padding-top: 8px; border-top: 1px solid var(--line); font-size: 9pt; }
+    .sign b { color: var(--navy); }
+    footer { margin-top: 8px; font-size: 7.8pt; color: var(--muted); text-align: center; }
+    @media screen and (max-width: 820px) {
+      .page { width: auto; min-height: 0; margin: 10px; padding: 18px 16px; }
+      header { flex-direction: column; } h1 { text-align: right; }
+      .meta { grid-template-columns: repeat(2, 1fr); } .two { grid-template-columns: 1fr; }
+      table { font-size: 9.5pt; }
+    }
+    @page { size: A4; margin: 0; }
+    @media print {
+      body { background: #fff; } .bar { display: none; }
+      .page { margin: 0; box-shadow: none; width: 210mm; min-height: 297mm; }
+      * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    }
+  </style>
+</head>
+<body>
+  <div class="bar">
+    <button type="button" onclick="window.print()">طباعة / حفظ PDF</button>
+    <a href="index.html#work/sdlc-review-app">العودة إلى العمل في الملف</a>
+  </div>
+
+  <main class="page">
+    <header>
+      <div class="gov">
+        المملكة العربية السعودية<br>
+        وزارة التعليم<br>
+        <b>المتوسطة الثانية والثانوية الحادية عشرة بالمبرز — الأحساء</b>
+      </div>
+      <h1>خطة درس<small>مراجعة دورة حياة تطوير الأنظمة (SDLC) بالمحطات التفاعلية</small></h1>
+    </header>
+
+    <div class="meta">
+      <div><b>المادة</b>التقنية الرقمية</div>
+      <div><b>نوع الدرس</b>درس مراجعة تطبيقي</div>
+      <div><b>زمن الحصة</b>50 دقيقة</div>
+      <div><b>العام الدراسي</b>1448هـ</div>
+    </div>
+
+    <h2>نواتج التعلم</h2>
+    <p style="margin:0 0 3px">يُتوقع في نهاية الحصة أن تكون الطالبة قادرة على أن:</p>
+    <ol>
+      <li>ترتّب مراحل دورة حياة تطوير الأنظمة وتشرح دور كل مرحلة.</li>
+      <li>تُجري دراسة جدوى خماسية لفكرة نظام: اقتصادية، وفنية، وتشغيلية، وقانونية، وزمنية.</li>
+      <li>تفرز المتطلبات إلى وظيفية وغير وظيفية.</li>
+      <li>تكتشف أخطاء تجربة المستخدم في نماذج الواجهات (Wireframes).</li>
+      <li>تصحّح أخطاء برمجية بسيطة، وتصنّف نوع الصيانة المناسب لكل حالة.</li>
+    </ol>
+
+    <div class="two">
+      <div>
+        <h2>الاستراتيجيات</h2>
+        <div class="chips"><span>التعلم بالمحطات</span><span>التلعيب: نقاط وأوسمة</span><span>التعلم التعاوني</span><span>التعلم النشط</span></div>
+        <h2>الوسائل ومصادر التعلم</h2>
+        <ul>
+          <li>تطبيق «محطات مراجعة SDLC» من تصميم المعلمة (Google Sites).</li>
+          <li>الشاشة التفاعلية، ومؤقت الحصة داخل التطبيق.</li>
+          <li>أجهزة الطالبات أو أجهزة المعمل.</li>
+        </ul>
+      </div>
+      <div>
+        <h2>المهارات والقيم</h2>
+        <ul>
+          <li>التفكير الناقد وحل المشكلات.</li>
+          <li>العمل بروح الفريق وتوزيع الأدوار.</li>
+          <li>الإتقان والدقة في المراجعة والتصحيح.</li>
+        </ul>
+        <h2>التهيئة</h2>
+        <p style="margin:0">سؤال مثير: «لو طُلب منكِ بناء تطبيق لمقصف المدرسة، من أين تبدئين؟» ثم ربط الإجابات بمراحل الدورة، وعرض المحطات وقواعد النقاط.</p>
+      </div>
+    </div>
+
+    <h2>سير الحصة</h2>
+    <table>
+      <thead><tr><th>الزمن</th><th>المرحلة</th><th>دور المعلمة</th><th>دور الطالبة</th></tr></thead>
+      <tbody>
+        <tr><td class="t">5 د</td><td>التهيئة</td><td>تطرح السؤال المثير وتشرح المحطات ونظام النقاط والأوسمة.</td><td class="s">تشارك بإجابتها وتتعرف على المهام.</td></tr>
+        <tr><td class="t">8 د</td><td>المحطة 1: التخطيط</td><td>تتابع المجموعات وتوجّه بالأسئلة.</td><td class="s">تُجري دراسة جدوى خماسية لفكرة نظام.</td></tr>
+        <tr><td class="t">8 د</td><td>المحطة 2: التحليل</td><td>تقدّم تغذية راجعة فورية على الفرز.</td><td class="s">تفرز بنكاً من 10 متطلبات إلى وظيفية وغير وظيفية.</td></tr>
+        <tr><td class="t">8 د</td><td>المحطة 3: التصميم</td><td>تناقش مع المجموعة سبب كل خطأ.</td><td class="s">تفحص 4 نماذج واجهات وتحدد أخطاء تجربة المستخدم.</td></tr>
+        <tr><td class="t">8 د</td><td>المحطة 4: التنفيذ والصيانة</td><td>تدعم المتعثرات وتتحقق من التصنيف.</td><td class="s">تصحح أخطاء برمجية وتصنف نوع الصيانة.</td></tr>
+        <tr><td class="t">8 د</td><td>التقويم الختامي</td><td>تفتح الاختبار الشامل وتراقب النتائج.</td><td class="s">تجيب عن الاختبار الشامل داخل التطبيق.</td></tr>
+        <tr><td class="t">5 د</td><td>الغلق والتأمل</td><td>تلخّص المراحل وتعلن الأوسمة.</td><td class="s">تكتب انطباعها في لوحة المشاركة.</td></tr>
+      </tbody>
+    </table>
+
+    <div class="two">
+      <div>
+        <h2>التقويم</h2>
+        <ul>
+          <li><b>تكويني:</b> نقاط كل محطة وتغذية راجعة فورية من المعلمة.</li>
+          <li><b>ختامي:</b> الاختبار الشامل داخل التطبيق.</li>
+          <li><b>شاهد:</b> تقرير الشواهد الذي يولّده التطبيق.</li>
+        </ul>
+      </div>
+      <div>
+        <h2>مراعاة الفروق الفردية والواجب</h2>
+        <ul>
+          <li>دعم فوري للمتعثرات أثناء التنقل بين المحطات.</li>
+          <li>رابط التطبيق متاح بعد الحصة للتدرب الذاتي (علاجي وإثرائي).</li>
+          <li><b>الواجب:</b> إعادة المحطة الأضعف ذاتياً عبر الرابط.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="sign">
+      <div>معلمة المادة: <b>أسماء حمدان الخديدي</b></div>
+      <div>اطلاع المديرة: ............................</div>
+    </div>
+    <footer>جزء من الملف المهني التنفيذي — أسماء حمدان محمد الخديدي</footer>
+  </main>
+</body>
+</html>

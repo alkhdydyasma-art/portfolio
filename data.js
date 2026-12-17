@@ -767,7 +767,7 @@ const PORTFOLIO_DATA = {
       domain: 'innovation',
       type: 'systems',
       featured: false,
-      evalItems: ['e4', 'e7', 'e11'],
+      evalItems: ['e4', 'e6', 'e7', 'e11'],
       challenge:
         'مراجعة مراحل دورة حياة تطوير الأنظمة بالأسئلة المباشرة تقيس الحفظ لا المهارة، ' +
         'والطالبة تحتاج أن تمارس كل مرحلة كما يمارسها فريق تطوير حقيقي.',
@@ -781,11 +781,13 @@ const PORTFOLIO_DATA = {
       kpis: [
         { value: '4 محطات', label: 'تغطي مراحل دورة حياة النظام', src: 'لقطة شاشة التطبيق' },
         { value: '50 دقيقة', label: 'خطة حصة كاملة بمؤقت', src: 'لقطة شاشة التطبيق' },
-        { value: '5 أوسمة', label: 'نظام تحفيز بالنقاط والأوسمة', src: 'لقطة شاشة التطبيق' }
+        { value: '5 أوسمة', label: 'نظام تحفيز بالنقاط والأوسمة', src: 'لقطة شاشة التطبيق' },
+        { value: '5 نواتج', label: 'خطة درس مكتوبة بالنواتج والاستراتيجيات وسير الحصة والتقويم', src: 'خطة الدرس' }
       ],
       sustainability: 'رابط دائم يُعاد استخدامه مع كل دفعة، وقالب المحطات قابل للتطبيق على وحدات أخرى.',
       link: 'https://sites.google.com/view/sdlc-review-application/full-page-embed',
-      images: ['sdlc-stations.jpg'],
+      docs: [{ label: 'خطة الدرس (صفحة واحدة)', href: 'lesson-plan.html' }],
+      images: ['sdlc-stations.jpg', 'sdlc-lesson-plan.jpg'],
       tags: ['SDLC', 'دورة حياة النظام', 'محطات تفاعلية', 'تلعيب', 'تطبيق ويب', 'Wireframes']
     },
     {
