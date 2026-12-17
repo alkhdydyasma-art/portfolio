@@ -269,12 +269,20 @@ const PORTFOLIO_DATA = {
           { label: 'كشف حضور الورشة المعتمد', work: 'gifted-teachers-workshop-1448', img: 'gifted-workshop-attendance.jpg' },
           { label: 'ورشة تصميم الاختبارات بالذكاء الاصطناعي', work: 'ai-websites-workshops' } ] }
       ] },
-      e3: { desc: 'التواصل، إشعارات المستوى', groups: [ { evidence: [
-        { label: 'تقارير مستوى ورسائل متابعة عبر مدرستي', work: 'parents-remote-learning', img: 'parent-level-reports.jpg' },
-        { label: 'تعهد الطالبة: 18 من 18 أكملن الواجبات', work: 'parents-remote-learning', img: 'student-pledge-form.jpg' },
-        { label: 'منصة «نجوم التقنية الرقمية» للشراكة', work: 'digital-stars-1448', img: 'digital-stars-wall.jpg' },
-        { label: 'مبادرة سجل الاستئذان لأولياء الأمور', work: 'smart-permission', img: 'permission-initiative-report.jpg' }
-      ] } ] },
+      e3: { desc: 'قنوات تواصل منتظمة عبر منصة مدرستي: إعلانات أسبوعية، وتقارير فردية، وتنبيهات رسمية', groups: [
+        { label: 'تواصل منتظم (أسبوعي)', evidence: [
+          { label: 'إعلان الخطة الأسبوعية لأولياء أمور 4 فصول (الأسبوعان 15 و16)', work: 'parent-communication-madrasati-1448', img: 'parent-weekly-plans.jpg' },
+          { label: 'تقارير مستوى ورسائل متابعة عبر مدرستي', work: 'parents-remote-learning', img: 'parent-level-reports.jpg' }
+        ] },
+        { label: 'تقارير فردية للطالبة', evidence: [
+          { label: 'رسالة تقرير طالبة مرفق بها ملفها', work: 'parent-communication-madrasati-1448', img: 'parent-report-message.jpg' },
+          { label: 'تقرير أداء فردي: تقييمات وأوسمة وحضور', work: 'parent-communication-madrasati-1448', img: 'parent-student-report.jpg' }
+        ] },
+        { label: 'متابعة الحالات وإشعار مسبق', evidence: [
+          { label: 'تنبيه نهائي رسمي قبل رصد الدرجة مع مهلة للتعويض', work: 'parent-communication-madrasati-1448', img: 'parent-final-warning.jpg' },
+          { label: 'تعهد الطالبة: 18 من 18 أكملن الواجبات', work: 'parents-remote-learning', img: 'student-pledge-form.jpg' }
+        ] }
+      ] },
       e4: { desc: 'التنويع في استراتيجيات التدريس (التفصيل في قسم «الاستراتيجيات»)', groups: [ { evidence: [
         { label: 'التعلم بالمحطات', work: 'sdlc-review-app', img: 'sdlc-stations.jpg' },
         { label: 'التعلم باللعب ولعب الأدوار', work: 'game-based-pm-simulation', img: 'play-learning-report.jpg' },
@@ -956,6 +964,33 @@ const PORTFOLIO_DATA = {
       link: '',
       images: ['class-report-stats.jpg', 'plickers-saved-tests.jpg', 'plickers-grading.jpg', 'attendance-report.jpg', 'grade-distribution.jpg'],
       tags: ['بليكرز', 'تقويم تكويني', 'تقييم فردي', 'إدارة صفية', 'تحليل بيانات', 'مدرستي', 'تقارير']
+    },
+    {
+      id: 'parent-communication-madrasati-1448',
+      year: '1448',
+      title: 'التواصل المنتظم مع أولياء الأمور عبر منصة مدرستي',
+      subtitle: 'إعلان أسبوعي للخطة، وتقرير فردي لكل طالبة، وتنبيه رسمي مسبق قبل أي رصد مؤثر',
+      domain: 'values',
+      type: 'systems',
+      featured: false,
+      evalItems: ['e3', 'e1', 'e10'],
+      challenge:
+        'يعرف ولي الأمر غالباً بمستوى ابنته عند ظهور الدرجة النهائية، بعد أن يفوت وقت التدخل والتعويض.',
+      solution:
+        'قنوات تواصل رسمية ومنتظمة عبر منصة مدرستي، كلها موثقة ومؤرخة داخل النظام:\n' +
+        '1) إعلان الخطة الأسبوعية على مستوى الفصل لأولياء أمور الفصول الأربعة (ثالث/1 إلى ثالث/4) كل أسبوع، ليعرف ولي الأمر ما ستدرسه ابنته.\n' +
+        '2) تقرير فردي للطالبة يُرسل لولي أمرها: نقاط التقييم، والتقييمات الإيجابية والسلبية، والأوسمة، والحضور والتأخر، مع ملاحظات المعلمة.\n' +
+        '3) عند التقصير: تنبيه نهائي رسمي يوضح الواجبات غير المسلّمة ووزنها من التقييم، ويمنح مهلة محددة للتعويض قبل رصد الدرجة، حرصاً على حق الطالبة وإشراك الأسرة في الحل.',
+      tech: ['منصة مدرستي', 'التواصل المجتمعي', 'تقارير فردية'],
+      kpis: [
+        { value: '4 فصول', label: 'تصلها الخطة الأسبوعية عبر إعلانات الفصل', src: 'إدارة الإعلانات — مدرستي' },
+        { value: 'تقرير فردي', label: 'يشمل التقييمات والأوسمة والحضور لكل طالبة', src: 'تقرير الطالبة' },
+        { value: 'مهلة مسبقة', label: 'تنبيه رسمي قبل رصد أي درجة صفر', src: 'رسالة التنبيه النهائي' }
+      ],
+      sustainability: 'قنوات داخل النظام الرسمي، مؤرخة وقابلة للمراجعة، وتتكرر كل أسبوع وكل فصل دراسي.',
+      link: '',
+      images: ['parent-weekly-plans.jpg', 'parent-student-report.jpg', 'parent-student-report-2.jpg', 'parent-report-message.jpg', 'parent-final-warning.jpg'],
+      tags: ['أولياء الأمور', 'مدرستي', 'تواصل', 'تقارير فردية', 'الخطة الأسبوعية']
     },
     {
       id: 'parents-remote-learning',
