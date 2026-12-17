@@ -312,6 +312,7 @@ const PORTFOLIO_DATA = {
         { label: 'حائط الطالبات المتميزات', work: 'sdlc-review-app', img: 'sdlc-motivation-wall.jpg' },
         { label: 'لوحة تصدر منصة مدرستي', work: 'classroom-environment-1448', img: 'madrasati-leaderboard.jpg' },
         { label: 'مهام متدرجة بثلاثة مستويات', work: 'innovation-exhibition-1448', img: 'flowchart-3-levels.jpg' },
+        { label: 'وضع دعم لصعوبات التعلم ومسار إثرائي', work: 'ai2-mastery-challenge-1448' },
         { label: 'تعليم متمايز حسب أنماط التعلم (VARK)', work: 'web-design-differentiated-1447', img: 'vark-visual-css.jpg' }
       ] } ] },
       e9: { desc: 'قواعد الصف، ضبط السلوك', groups: [ { evidence: [
@@ -335,6 +336,7 @@ const PORTFOLIO_DATA = {
           { label: 'اختبار تفاعلي بمحطات ومؤقت', work: 'game-based-pm-simulation', img: 'pm-review-quiz.jpg' },
           { label: 'نقاط وتغذية راجعة في كل محطة', work: 'sdlc-review-app', img: 'sdlc-stations.jpg' } ] },
         { label: 'تقويم أدائي (عملي)', evidence: [
+          { label: 'تحدّي الإتقان: 5 محطات بمؤشر إتقان', work: 'ai2-mastery-challenge-1448' },
           { label: 'سلّم تقدير للاختبار العملي', work: 'practical-rubric-tracker-1447', img: 'rubric-tracker-table.jpg' },
           { label: 'مهمة تطبيقية على Wokwi', work: 'steam-arduino-1447', img: 'arduino-wokwi-blink.jpg' } ] },
         { label: 'تقويم المشاريع', evidence: [
@@ -371,7 +373,7 @@ const PORTFOLIO_DATA = {
     { name: 'التعلم بالمحطات', how: 'تدور الفرق على محطات تطبيقية لكل مرحلة من الوحدة ضمن حصة واحدة محددة الزمن.',
       works: ['sdlc-review-app'] },
     { name: 'التعليم المتمايز', how: 'تصنيف الطالبات حسب أنماط التعلم (VARK) ومستويات الأداء، ومواد ومهام تناسب كل فئة.',
-      works: ['web-design-differentiated-1447', 'innovation-exhibition-1448', 'classroom-environment-1448', 'results-analysis-1448'] },
+      works: ['ai2-mastery-challenge-1448', 'web-design-differentiated-1447', 'innovation-exhibition-1448', 'classroom-environment-1448', 'results-analysis-1448'] },
     { name: 'التقويم التكويني والتغذية الراجعة الفورية', how: 'رصد مستمر للإنجاز بأدوات تحسب الدرجة تلقائياً وتكشف المهارة الناقصة لكل طالبة في وقتها.',
       works: ['classroom-analytics-1448', 'daily-follow-up-record-1447', 'practical-rubric-tracker-1447', 'nasmo-simulator', 'classroom-environment-1448', 'digital-stars-1448'] },
     { name: 'التدريس العلاجي والإثرائي المبني على البيانات', how: 'تحليل النتائج وتصنيف الطالبات إلى فئات، ثم تدخلات علاجية وإثرائية موجَّهة لكل فئة ومتابعة أثرها.',
@@ -652,6 +654,33 @@ const PORTFOLIO_DATA = {
       link: 'https://sites.google.com/view/misqd/full-page-embed',
       images: ['basmati-program-report.jpg', 'basmati-lesson-screens.jpg'],
       tags: ['الأمن السيبراني', 'البصمة الرقمية', 'درس تفاعلي', 'محاكاة', 'الموهوبات']
+    },
+    {
+      id: 'ai2-mastery-challenge-1448',
+      year: '1448',
+      title: 'تحدّي الإتقان: خريطة مهارات App Inventor الدامجة',
+      subtitle: 'مهمة أدائية تفاعلية من خمس محطات لطالبات التقنية الرقمية 3، بوضع دعم لصعوبات التعلم ومسار إثرائي للموهوبات',
+      domain: 'learning',
+      type: 'innovation',
+      featured: false,
+      evalItems: ['e4', 'e8', 'e11'],
+      challenge:
+        'مراجعة وحدة App Inventor تحتاج قياس المهارة لا الحفظ، والفصل الواحد يضم طالبة تحتاج دعماً قرائياً وبصرياً وطالبة موهوبة تحتاج تحدياً أعمق؛ والاختبار الموحّد لا يناسبهما معاً.',
+      solution:
+        'مراجعة شاملة تفاعلية على منصة ميم بخريطة مهارات من خمس محطات، لكل محطة وسيط مختلف: لمس، وفرز بالسحب، واستماع، وتحليل.\n' +
+        'يرتفع «مؤشر الإتقان» مع كل إجابة صحيحة من المحاولة الأولى، وتظهر نسبة التقدم وبطاقة إنجاز للطالبة.\n' +
+        '«وضع الدعم» لصعوبات التعلم يُفعَّل بنقرة: تكبير النص حتى 150%، وقراءة كل سؤال صوتياً، وإلغاء المؤقت، وتلميح مجاني قبل أي محاولة، وتقليل المشتتات في الفرز، وتباين عالٍ، وتمييز مناطق اللمس.\n' +
+        'ومسار إثرائي للموهوبات.',
+      tech: ['منصة ميم', 'محطات تفاعلية', 'تصميم دامج', 'App Inventor'],
+      kpis: [
+        { value: '5 محطات', label: 'خريطة مهارات بوسائط مختلفة: لمس، فرز، استماع، تحليل', src: 'المهمة المنشورة' },
+        { value: 'وضع دعم', label: 'لصعوبات التعلم: قراءة صوتية، نص أكبر، بلا مؤقت، تلميح مجاني', src: 'المهمة المنشورة' },
+        { value: 'مؤشر إتقان', label: 'يقيس الإجابة الصحيحة من المحاولة الأولى', src: 'المهمة المنشورة' }
+      ],
+      sustainability: 'رابط واحد يُستخدم للمراجعة الصفية والذاتية مع كل دفعة، ويخدم الفئات الثلاث في الفصل نفسه.',
+      link: 'https://www.meeem.ai/p/9b07f2263c3f34933e0f/',
+      images: [],
+      tags: ['مهمة أدائية', 'تعليم دامج', 'صعوبات التعلم', 'الموهوبات', 'App Inventor', 'تقويم تكويني']
     },
     {
       id: 'learning-planning-1448',
