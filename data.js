@@ -513,7 +513,7 @@ const PORTFOLIO_DATA = {
         'بدل تلقيها، مع استمرار التطبيق العملي حتى عند ضعف اتصال المعامل.',
       solution:
         'بناء غرفة هروب رقمية ثلاثية الأبعاد «مختبر البرمجة المظلم: 3D Survival Escape»: تجد الطالبة نفسها محاصرة في معمل رقمي مظلم يتجول فيه كيان رقمي ضار (Cyber Stalker)، ' +
-        'وسلاحها الوحيد لإبعاده وفتح الأبواب هو مفاهيم إدارة المشاريع والأمن السيبراني من منهج التقنية الرقمية 3، فتحلّ 10 ألغاز خلال 50 دقيقة مع عدّاد وقت ومؤشر خطر وتعليق صوتي.\n' +
+        'وسلاحها الوحيد لإبعاده وفتح الأبواب هو مفاهيم إدارة المشاريع والأمن السيبراني من منهج التقنية الرقمية 3، فتحلّ 10 ألغاز خلال 50 دقيقة عبر 4 مراحل: التخطيط، ثم السيرفرات، ثم الأمن، ثم الخزنة، مع عدّاد وقت للحصة ومؤشر خطر وتعليق صوتي.\n' +
         'وعند الخروج تحصل الطالبة على «شهادة خبيرة البقاء والأمن الرقمي» تعرض نتيجتها والوقت المنقضي، وشاركت الطالبات لقطات شهاداتهن في قناة الفصل على Teams.\n' +
         'إلى جانب دروس تفاعلية استكشافية للأمن السيبراني والبصمة الرقمية منشورة على Google Sites، وبيئة برمجة محلية (AI2Offline) لاستمرار التطبيق عند انقطاع الإنترنت.',
       tech: ['Google Sites', 'Escape Room 3D', 'Gamification', 'AI2Offline'],
@@ -525,7 +525,7 @@ const PORTFOLIO_DATA = {
       sustainability: 'الدروس منشورة برابط دائم، وتُعاد مع كل دفعة.',
       link: 'https://sites.google.com/view/digital-escape-room-3d/full-page-embed',
       docs: [{ label: 'تطبيق الدرس التفاعلي (Interactive Lesson App)', href: 'https://sites.google.com/view/interactive-leeson/full-page-embed' }],
-      images: ['escape-room-lab.jpg', 'escape-room-success.jpg', 'escape-room-ipad.jpg', 'escape-room-ipad2.jpg'],
+      images: ['escape-room-start.jpg', 'escape-room-success.jpg', 'escape-room-lab.jpg', 'escape-room-ipad.jpg', 'escape-room-ipad2.jpg'],
       tags: ['غرف هروب', 'ثلاثي الأبعاد', 'الأمن السيبراني', 'البصمة الرقمية', 'دروس تفاعلية', 'AI2Offline']
     },
     {
