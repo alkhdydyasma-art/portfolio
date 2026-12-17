@@ -662,7 +662,8 @@ const PORTFOLIO_DATA = {
       subtitle: 'مهمة أدائية تفاعلية من خمس محطات لطالبات التقنية الرقمية 3، بوضع دعم لصعوبات التعلم ومسار إثرائي للموهوبات',
       domain: 'learning',
       type: 'innovation',
-      featured: false,
+      featured: true,
+      headlineKpi: 1,
       evalItems: ['e4', 'e8', 'e11'],
       challenge:
         'مراجعة وحدة App Inventor تحتاج قياس المهارة لا الحفظ، والفصل الواحد يضم طالبة تحتاج دعماً قرائياً وبصرياً وطالبة موهوبة تحتاج تحدياً أعمق؛ والاختبار الموحّد لا يناسبهما معاً.',
@@ -1308,7 +1309,7 @@ const PORTFOLIO_DATA = {
       subtitle: 'ميثاق تلتزم به الطالبات، وأدوار قيادية بينهن، وتحفيز مرتبط بالسلوك، وتكريم موثّق',
       domain: 'values',
       type: 'capacity',
-      featured: true,
+      featured: false,
       headlineKpi: 0,
       evalItems: ['e1', 'e3', 'e8', 'e9'],
       challenge:
