@@ -942,11 +942,14 @@ const PORTFOLIO_DATA = {
         { value: '20', label: 'فكرة مشروع تطبيق مرتبطة بحياة الطالبات', src: 'خطة وتوزيع مشاريع App Inventor' },
         { value: '4', label: 'أدوار محددة لكل مجموعة مع إثبات داخل التطبيق', src: 'خطة وتوزيع مشاريع App Inventor' },
         { value: '10', label: 'درجات: 4 مشتركة لجودة المنتج و6 فردية للمهمة والمناقشة', src: 'بطاقة تقييم المجموعة' },
-        { value: 'يعمل', label: 'تطبيق «دليل الإسعافات الأولية» يعمل على الجوال', src: 'تسجيل شاشة للتطبيق' }
+        { value: '2', label: 'تطبيقان يعملان على الجوال: «دليل الإسعافات الأولية» و«موسوعة الفضاء والفلك»', src: 'تسجيلا شاشة للتطبيقين' }
       ],
       sustainability: 'الخطة وبطاقة التقييم قالب جاهز يُعاد استخدامه مع أي مشروع جماعي، والتطبيقات المكتملة نماذج مرجعية للدفعات القادمة.',
       link: '',
-      videos: [{ src: 'ai2-firstaid.mp4', poster: 'ai2-firstaid-home.jpg', caption: 'تطبيق «دليل الإسعافات الأولية» يعمل على الجوال: القائمة ثم شاشة المحتوى ثم العودة' }],
+      videos: [
+        { src: 'ai2-firstaid.mp4', poster: 'ai2-firstaid-home.jpg', caption: 'تطبيق «دليل الإسعافات الأولية» يعمل على الجوال: القائمة ثم شاشة المحتوى ثم العودة' },
+        { src: 'ai2-space-encyclopedia.mp4', poster: 'ai2-space-encyclopedia.jpg', caption: 'تطبيق «موسوعة الفضاء والفلك»: اختيار الكوكب من القائمة، وشاشة لكل كوكب، وزر العودة للرئيسية' }
+      ],
       docs: [{ label: 'عرض درس «رحلتنا في عالم التطبيقات» (PDF)', href: 'assets/1448/ai2-lesson-deck.pdf' }],
       images: ['ai2-firstaid-home.jpg', 'ai2-lesson-slide-01.jpg', 'ai2-lesson-slide-03.jpg', 'ai2-lesson-slide-08.jpg', 'ai2-lesson-slide-13.jpg', 'ai2-firstaid-screen2.jpg', 'ai2-firstaid-listpicker.jpg'],
       tags: ['App Inventor', 'تعلم قائم على المشاريع', 'عمل تعاوني', 'تقييم فردي', 'عدالة التقييم', 'Teams']
