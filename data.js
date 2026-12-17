@@ -267,7 +267,9 @@ const PORTFOLIO_DATA = {
         { label: 'ورش للمعلمات', evidence: [
           { label: 'ورشة «كيف تكتشفين الموهوبات؟» — 9 معلمات', work: 'gifted-teachers-workshop-1448', img: 'gifted-workshop-poster.jpg' },
           { label: 'كشف حضور الورشة المعتمد', work: 'gifted-teachers-workshop-1448', img: 'gifted-workshop-attendance.jpg' },
-          { label: 'ورشة تصميم الاختبارات بالذكاء الاصطناعي', work: 'ai-websites-workshops' } ] }
+          { label: 'ورشة تصميم الاختبارات بالذكاء الاصطناعي', work: 'ai-websites-workshops' } ] },
+        { label: 'مشاركة الأدوات والخبرات', evidence: [
+          { label: 'مشاركة قالب رصد السلوك مع شرح عملي للزميلات', work: 'behavior-tracker-numbers-1448', img: 'behavior-tracker-share.jpg' } ] }
       ] },
       e3: { desc: 'قنوات تواصل منتظمة عبر منصة مدرستي: إعلانات أسبوعية، وتقارير فردية، وتنبيهات رسمية', groups: [
         { label: 'تواصل منتظم (أسبوعي)', evidence: [
@@ -329,6 +331,7 @@ const PORTFOLIO_DATA = {
       ] } ] },
       e9: { desc: 'قواعد الصف، ضبط السلوك', groups: [ { evidence: [
         { label: 'ميثاق الانضباط (قواعد الصف)', work: 'classroom-environment-1448', img: 'charter.jpg' },
+        { label: 'سجل رصد السلوك الآلي بإجراء متدرج', work: 'behavior-tracker-numbers-1448', img: 'behavior-tracker-template.jpg' },
         { label: 'رصد المشاركة والانضباط مباشرة', work: 'classroom-analytics-1448', img: 'plickers-grading.jpg' },
         { label: 'تقرير إحصائي: مشاركة 96%', work: 'classroom-analytics-1448', img: 'class-report-stats.jpg' },
         { label: 'المنظومة التربوية: القيم والقيادة', work: 'values-framework-1448' },
@@ -964,6 +967,34 @@ const PORTFOLIO_DATA = {
       link: '',
       images: ['class-report-stats.jpg', 'plickers-saved-tests.jpg', 'plickers-grading.jpg', 'attendance-report.jpg', 'grade-distribution.jpg'],
       tags: ['بليكرز', 'تقويم تكويني', 'تقييم فردي', 'إدارة صفية', 'تحليل بيانات', 'مدرستي', 'تقارير']
+    },
+    {
+      id: 'behavior-tracker-numbers-1448',
+      year: '1448',
+      title: 'سجل رصد السلوك الصفي الآلي ومشاركته مع الزميلات',
+      subtitle: 'قالب Numbers يرصد المخالفة ويحسب الخصم ويحدد الإجراء المتدرج تلقائياً، شاركته مع زميلات المدرسة مع شرح عملي',
+      domain: 'values',
+      type: 'systems',
+      featured: false,
+      evalItems: ['e9', 'e2', 'e3'],
+      challenge:
+        'رصد المخالفات السلوكية ورقياً يستهلك وقت الحصة، ويختلف فيه الإجراء من حالة لأخرى، فلا يكون التدرج في العقوبة واضحاً ولا موحداً.',
+      solution:
+        'تصميم سجل لرصد المخالفات السلوكية داخل الفصل على تطبيق Numbers، بورقة لكل فصل (3/1، 3/2، 3/3). تختار المعلمة المخالفة من قائمة معتمدة، ' +
+        'مثل التأخر عن الحصة، وعدم حل الواجب، وإثارة الفوضى، والعبث بالأجهزة، والأكل داخل الحصة، وعدم ارتداء الزي.\n' +
+        'ثم يحسب السجل عدد المخالفات ومقدار الخصم والدرجة النهائية تلقائياً، ويحدد الإجراء المتدرج: توثيق وتنبيه شفوي أولاً، ثم إشعار ولي الأمر رسمياً وتوقيع تعهد وإحالة للموجهة الطلابية عند التكرار، مع تنبيهات شرطية بالألوان.\n' +
+        'وشاركت القالب مع زميلات المدرسة في 21 أغسطس 2026، مع شرح عملي بالفيديو لطريقة الاستخدام، لتوحيد الإجراء وتوفير وقت الرصد.',
+      tech: ['Apple Numbers', 'تنسيق شرطي', 'معادلات', 'لائحة السلوك'],
+      kpis: [
+        { value: '7 مخالفات', label: 'معرّفة في قائمة موحدة بإجراء متدرج لكل مستوى', src: 'قالب Numbers' },
+        { value: 'تلقائي', label: 'حساب الخصم والدرجة وتحديد الإجراء دون حساب يدوي', src: 'قالب Numbers' },
+        { value: 'مشاركة', label: 'القالب وشرحه مع زميلات المدرسة لنقل الخبرة', src: 'رسالة مجموعة المعلمات (2026/8/21)' }
+      ],
+      sustainability: 'قالب قابل للنسخ: تحفظ كل معلمة نسختها وتضيف أوراق فصولها، ويُعاد استخدامه كل فصل دراسي.',
+      link: '',
+      images: ['behavior-tracker-template.jpg', 'behavior-tracker-share.jpg'],
+      videos: [{ src: 'behavior-tracker-demo.mp4', poster: 'behavior-tracker-demo-poster.jpg', caption: 'شرح عملي لاستخدام القالب على الجوال' }],
+      tags: ['السلوك', 'الإدارة الصفية', 'Numbers', 'مجتمع مهني', 'مشاركة الخبرات']
     },
     {
       id: 'parent-communication-madrasati-1448',
