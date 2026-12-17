@@ -499,8 +499,8 @@ const PORTFOLIO_DATA = {
     {
       id: 'escape-rooms-ai2offline',
       year: '1448',
-      title: 'دروس تفاعلية للأمن السيبراني وغرفة هروب رقمية ثلاثية الأبعاد',
-      subtitle: 'دروس تفاعلية منشورة على الويب وغرفة هروب «Digital Escape Room 3D» لمقررات التقنية الرقمية',
+      title: 'غرفة الهروب الرقمية ثلاثية الأبعاد والدروس التفاعلية',
+      subtitle: 'غرفة هروب «Digital Escape Room 3D» تحل فيها الطالبات ألغاز المحتوى للخروج، ودروس تفاعلية منشورة على الويب',
       domain: 'innovation',
       type: 'innovation',
       featured: false,
