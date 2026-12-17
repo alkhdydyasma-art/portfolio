@@ -909,3 +909,4 @@ button.ev:hover { box-shadow: var(--shadow); transform: translateY(-2px); }
 @media print { .w-videos, .vid-badge { display: none !important; } }
 .w-videos.is-multi { align-items: start; }
 .work-links { display: flex; flex-wrap: wrap; gap: 8px; }
+.hero-meta { margin-top: 4px; font-size: .86rem; color: var(--muted); }

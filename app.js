@@ -313,6 +313,7 @@
         <p class="eyebrow">الملف المهني التنفيذي</p>
         <h1>${esc(profile.fullName)}</h1>
         ${role ? `<p class="hero-role">${esc(role)}</p>` : ''}
+        ${profile.qualification || profile.experience ? `<p class="hero-meta">${[profile.qualification, profile.experience].filter(Boolean).map(esc).join(' · ')}</p>` : ''}
         <p class="hero-headline">${esc(profile.headline)}</p>
         <p class="hero-statement">${esc(profile.statement)}</p>
         <div class="hero-contact">

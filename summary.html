@@ -79,7 +79,7 @@
     document.getElementById('page').innerHTML =
       '<header><div><h1>' + esc(P.fullName) + '</h1>' +
       ((P.roles || []).length ? '<div class="role">' + esc(P.roles[0]) + '</div>' : '') +
-      '<div class="sub">' + esc(P.qualification) + ' · ' + esc(P.headline) + '</div></div>' +
+      '<div class="sub">' + esc(P.qualification) + (P.experience ? ' · ' + esc(P.experience) : '') + ' · ' + esc(P.headline) + '</div></div>' +
       '<div class="contact">' + (c.email ? '<b>' + esc(c.email) + '</b>' : '') + esc(site) + '</div></header>' +
       '<p class="statement">' + esc(P.statement) + '</p>' +
       '<h2>الأثر المثبت بالشواهد</h2><div class="ev">' + (P.evidenceHighlights || []).map(function (h) {
