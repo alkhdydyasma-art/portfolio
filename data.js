@@ -309,7 +309,7 @@ const PORTFOLIO_DATA = {
       // رابط لوحة Softr: لا تضعيه إلا إذا كانت محمية بتسجيل دخول، لأن السجلات فيها بيانات طالبات وأولياء أمور
       // link: 'https://rory75004.softr.app/',
       link: '',
-      images: ['permission-form.jpg', 'permission-airtable.jpg'],
+      images: ['permission-initiative-report.jpg', 'permission-form.jpg', 'permission-airtable.jpg'],
       tags: ['أتمتة', 'QR', 'Airtable', 'Softr', 'حوكمة البيانات', 'أولياء الأمور', 'استئذان']
     },
     {
@@ -653,7 +653,7 @@ const PORTFOLIO_DATA = {
       domain: 'values',
       type: 'innovation',
       featured: false,
-      evalItems: ['e6', 'e8', 'e9', 'e11'],
+      evalItems: ['e5', 'e6', 'e8', 'e9', 'e11'],
       challenge: 'بناء بيئة صفية منضبطة وإيجابية تراعي اختلاف الطالبات في أنماط التعلم وتحفّز المشاركة المستمرة.',
       solution:
         'صياغة ميثاق للانضباط والتفاعل الإيجابي تلتزم به الطالبات، وتصنيف كل فصل وفق أنماط التعلم الأربعة ' +
@@ -664,12 +664,13 @@ const PORTFOLIO_DATA = {
       kpis: [
         { value: '4 أنماط', label: 'تصنيف أنماط التعلم لكل فصل', src: 'ملف تصنيف أنماط التعلم' },
         { value: '6 أوسمة', label: 'نظام تحفيز رقمي', src: 'لقطة أداة الإدارة الصفية' },
+        { value: '32', label: 'طالبة كُرّمت في «لوحة تصدر منصة مدرستي» (نتيجة 93% فأعلى) في 4 فصول — الفصل الأول 1448', src: 'لوحة تصدر منصة مدرستي (8 رجب 1448)' },
         { value: '114 مقابل 34', label: 'تقييماً إيجابياً مقابل سلبي في فصل 3/1 (25 طالبة)', src: 'التقرير الشامل لفصل 3/1 (1448/5/23)' },
         { value: '40%', label: 'وزن المشروع والاختبار العملي في التقويم', src: 'توزيع درجات المادة' }
       ],
       sustainability: 'ميثاق وأدوات تُعاد مع كل فصل دراسي، وتصنيف يُحدَّث ويوجّه اختيار الاستراتيجيات.',
       link: '',
-      images: ['charter.jpg'],
+      images: ['charter.jpg', 'madrasati-leaderboard.jpg'],
       tags: ['الإدارة الصفية', 'ميثاق', 'أنماط التعلم', 'Plickers', 'تحفيز', 'تقويم تكويني']
     },
     {
