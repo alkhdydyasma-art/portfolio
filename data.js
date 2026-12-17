@@ -315,6 +315,7 @@ const PORTFOLIO_DATA = {
         { label: 'لوحة تصدر منصة مدرستي', work: 'classroom-environment-1448', img: 'madrasati-leaderboard.jpg' },
         { label: 'مهام متدرجة بثلاثة مستويات', work: 'flowchart-differentiated-1448', img: 'flowchart-3-levels.jpg' },
         { label: 'وضع تسهيلات لصعوبات التعلم ومسار إثرائي', work: 'ai2-mastery-challenge-1448', img: 'mastery-support-mode.jpg' },
+        { label: 'غرفة هروب ثلاثية الأبعاد: 10 ألغاز وشهادة إتقان', work: 'escape-rooms-ai2offline', img: 'escape-room-success.jpg' },
         { label: 'تنفيذ يدوي للطالبة التي تتعلم باليد', work: 'flowchart-differentiated-1448', img: 'flowchart-handson.jpg' },
         { label: 'تعليم متمايز حسب أنماط التعلم (VARK)', work: 'web-design-differentiated-1447', img: 'vark-visual-css.jpg' }
       ] } ] },
@@ -506,24 +507,25 @@ const PORTFOLIO_DATA = {
       domain: 'innovation',
       type: 'innovation',
       featured: false,
-      evalItems: ['e4', 'e7', 'e8'],
+      evalItems: ['e4', 'e7', 'e8', 'e11'],
       challenge:
         'مفاهيم مثل الأمن السيبراني والبصمة الرقمية ودورة حياة النظام مجردة، وتحتاج أسلوباً يجعل الطالبة تكتشفها بنفسها ' +
         'بدل تلقيها، مع استمرار التطبيق العملي حتى عند ضعف اتصال المعامل.',
       solution:
-        'تصميم دروس تفاعلية استكشافية للأمن السيبراني والبصمة الرقمية ونشرها على Google Sites، ' +
-        'وبناء غرفة هروب رقمية ثلاثية الأبعاد تحلّ فيها الطالبات ألغازاً مرتبطة بالمحتوى للخروج، ' +
-        'إلى جانب تجهيز بيئة برمجة محلية (AI2Offline) لاستمرار تطوير التطبيقات عند انقطاع الإنترنت.',
+        'بناء غرفة هروب رقمية ثلاثية الأبعاد «مختبر البرمجة المظلم: 3D Survival Escape»: تجد الطالبة نفسها محاصرة في معمل رقمي مظلم يتجول فيه كيان رقمي ضار (Cyber Stalker)، ' +
+        'وسلاحها الوحيد لإبعاده وفتح الأبواب هو مفاهيم إدارة المشاريع والأمن السيبراني من منهج التقنية الرقمية 3، فتحلّ 10 ألغاز خلال 50 دقيقة مع عدّاد وقت ومؤشر خطر وتعليق صوتي.\n' +
+        'وعند الخروج تحصل الطالبة على «شهادة خبيرة البقاء والأمن الرقمي» تعرض نتيجتها والوقت المنقضي، وشاركت الطالبات لقطات شهاداتهن في قناة الفصل على Teams.\n' +
+        'إلى جانب دروس تفاعلية استكشافية للأمن السيبراني والبصمة الرقمية منشورة على Google Sites، وبيئة برمجة محلية (AI2Offline) لاستمرار التطبيق عند انقطاع الإنترنت.',
       tech: ['Google Sites', 'Escape Room 3D', 'Gamification', 'AI2Offline'],
       kpis: [
-        { value: '3D', label: 'غرفة هروب رقمية', src: 'موقع Digital Escape Room 3D' },
-        { value: 'تفاعلي', label: 'درس استكشافي في الأمن السيبراني والبصمة الرقمية', src: 'مواقع الدروس التفاعلية' },
+        { value: '10/10', label: 'إتقان تام في شهادات النجاح التي شاركتها الطالبات', src: 'لقطات الطالبات في قناة الفصل على Teams' },
+        { value: '10 ألغاز', label: 'في إدارة المشاريع والأمن السيبراني خلال 50 دقيقة', src: 'موقع Digital Escape Room 3D' },
         { value: 'دون إنترنت', label: 'استمرار التطبيق العملي عند انقطاع الاتصال' }
       ],
       sustainability: 'الدروس منشورة برابط دائم، وتُعاد مع كل دفعة.',
       link: 'https://sites.google.com/view/digital-escape-room-3d/full-page-embed',
       docs: [{ label: 'تطبيق الدرس التفاعلي (Interactive Lesson App)', href: 'https://sites.google.com/view/interactive-leeson/full-page-embed' }],
-      images: [],
+      images: ['escape-room-lab.jpg', 'escape-room-success.jpg', 'escape-room-ipad.jpg', 'escape-room-ipad2.jpg'],
       tags: ['غرف هروب', 'ثلاثي الأبعاد', 'الأمن السيبراني', 'البصمة الرقمية', 'دروس تفاعلية', 'AI2Offline']
     },
     {
