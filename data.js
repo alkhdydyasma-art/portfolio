@@ -286,6 +286,7 @@ const PORTFOLIO_DATA = {
         ] }
       ] },
       e4: { desc: 'التنويع في استراتيجيات التدريس (التفصيل في قسم «الاستراتيجيات»)', groups: [ { evidence: [
+          { label: 'مهارات التفكير العليا: ورقة «مساعد الذكاء الاصطناعي» بخمس مهام', work: 'ai-assistant-hots-worksheet-1448', img: 'ai-assistant-answer-key.jpg' },
         { label: 'التعلم بالمحطات', work: 'sdlc-review-app', img: 'sdlc-stations.jpg' },
         { label: 'التعلم باللعب ولعب الأدوار', work: 'game-based-pm-simulation', img: 'play-learning-report.jpg' },
         { label: 'التعلم بالمشاريع بأدوار محاسَبة', work: 'app-inventor-group-projects-1448', img: 'ai2-firstaid-home.jpg' },
@@ -349,6 +350,7 @@ const PORTFOLIO_DATA = {
         { label: 'تقويم تشخيصي (قبلي)', evidence: [
           { label: 'اختبار تشخيصي في بداية الوحدة', work: 'results-analysis-1448', img: 'diagnostic-test.jpg' } ] },
         { label: 'تقويم تكويني', evidence: [
+          { label: 'ورقة «مساعد الذكاء الاصطناعي»: تغذية راجعة ومناقشة لكل مجموعة', work: 'ai-assistant-hots-worksheet-1448', img: 'ai-assistant-worksheets-classes.jpg' },
           { label: 'تقييم فردي لحظي ببطاقات بليكرز لكل طالبة', work: 'classroom-analytics-1448', img: 'plickers-saved-tests.jpg' },
           { label: 'اختبار تفاعلي بمحطات ومؤقت', work: 'game-based-pm-simulation', img: 'pm-review-quiz.jpg' },
           { label: 'نقاط وتغذية راجعة في كل محطة', work: 'sdlc-review-app', img: 'sdlc-stations.jpg' } ] },
@@ -366,6 +368,7 @@ const PORTFOLIO_DATA = {
           { label: 'مقارنة قبلي وبعدي: حجم أثر 1.48', work: 'results-analysis-1448', img: 'impact-report-cyber.jpg' },
           { label: 'اختبار محاكٍ لأولمبياد نسمو', work: 'nasmo-simulator' } ] },
         { label: 'تقويم ذاتي وتأملي', evidence: [
+          { label: 'تقييم ذاتي بإشارات المرور في ورقة التفكير العليا', work: 'ai-assistant-hots-worksheet-1448', img: 'ai-assistant-worksheet-group.jpg' },
           { label: 'انطباعات الطالبات بعد المراجعة', work: 'sdlc-review-app', img: 'sdlc-motivation-wall.jpg' } ] }
       ] }
     },
@@ -383,7 +386,7 @@ const PORTFOLIO_DATA = {
     { name: 'التعلم القائم على المشاريع', how: 'تنتهي الوحدة بمنتج حقيقي تبنيه الطالبات: تطبيق جوال، أو نموذج ريادي، أو نموذج أولي يُعرض ويُحكَّم.',
       works: ['app-inventor-group-projects-1448', 'riyadi-entrepreneurship-1447', 'national-day-hackathon-96', 'innovation-exhibition-1448', 'student-mobile-apps-1447', 'steam-arduino-1447'] },
     { name: 'التعلم التعاوني بأدوار فردية محاسَبة', how: 'لكل طالبة دور محدد لا يتداخل مع غيرها، ويُثبت إسهامها داخل المنتج، وتُقيَّم عليه فردياً إلى جانب درجة الفريق.',
-      works: ['app-inventor-group-projects-1448', 'riyadi-entrepreneurship-1447', 'game-based-pm-simulation', 'defensethon-teams', 'class-activity-ai-values-1447'] },
+      works: ['ai-assistant-hots-worksheet-1448', 'app-inventor-group-projects-1448', 'riyadi-entrepreneurship-1447', 'game-based-pm-simulation', 'defensethon-teams', 'class-activity-ai-values-1447'] },
     { name: 'التلعيب والتعلم باللعب', how: 'غرف هروب رقمية، ومنافسات فرق، ونقاط وأوسمة تحوّل المراجعة إلى تحدٍّ محفّز.',
       works: ['escape-rooms-ai2offline', 'game-based-pm-simulation', 'sdlc-review-app', 'classroom-environment-1448'] },
     { name: 'المحاكاة ولعب الأدوار', how: 'تمارس الطالبة المفهوم في موقف يشبه الواقع: فريق مشروع بأدوار مهنية، ودوائر أردوينو على محاكٍ، واختبار محاكٍ للأولمبياد.',
@@ -393,7 +396,7 @@ const PORTFOLIO_DATA = {
     { name: 'التعليم المتمايز', how: 'تصنيف الطالبات حسب أنماط التعلم (VARK) ومستويات الأداء، ومواد ومهام تناسب كل فئة.',
       works: ['ai2-mastery-challenge-1448', 'flowchart-differentiated-1448', 'web-design-differentiated-1447', 'wireframes-elderly-1448', 'classroom-environment-1448', 'results-analysis-1448'] },
     { name: 'التقويم التكويني والتغذية الراجعة الفورية', how: 'رصد مستمر للإنجاز بأدوات تحسب الدرجة تلقائياً وتكشف المهارة الناقصة لكل طالبة في وقتها.',
-      works: ['classroom-analytics-1448', 'daily-follow-up-record-1447', 'practical-rubric-tracker-1447', 'nasmo-simulator', 'classroom-environment-1448', 'digital-stars-1448'] },
+      works: ['ai-assistant-hots-worksheet-1448', 'classroom-analytics-1448', 'daily-follow-up-record-1447', 'practical-rubric-tracker-1447', 'nasmo-simulator', 'classroom-environment-1448', 'digital-stars-1448'] },
     { name: 'التدريس العلاجي والإثرائي المبني على البيانات', how: 'تحليل النتائج وتصنيف الطالبات إلى فئات، ثم تدخلات علاجية وإثرائية موجَّهة لكل فئة ومتابعة أثرها.',
       works: ['results-analysis-1448', 'classroom-analytics-1448', 'results-analysis-1447', 'daily-follow-up-record-1447', 'reading-initiative-1447'] },
     { name: 'التعلم النشط: فكّر – زاوج – شارك', how: 'تفكير فردي ثم نقاش ثنائي ثم مشاركة مع الفصل لبناء الفهم قبل التطبيق.',
@@ -967,6 +970,37 @@ const PORTFOLIO_DATA = {
       link: '',
       images: ['class-report-stats.jpg', 'plickers-saved-tests.jpg', 'plickers-grading.jpg', 'attendance-report.jpg', 'grade-distribution.jpg'],
       tags: ['بليكرز', 'تقويم تكويني', 'تقييم فردي', 'إدارة صفية', 'تحليل بيانات', 'مدرستي', 'تقارير']
+    },
+    {
+      id: 'ai-assistant-hots-worksheet-1448',
+      year: '1448',
+      title: 'ورقة عمل مهارات التفكير العليا: «مساعد الذكاء الاصطناعي»',
+      subtitle: 'تطبيق عملي لدرس الذكاء الاصطناعي بخمس مهام: فكّر، حلّل، استنتج، ابتكر — مع تغذية راجعة ومناقشة لكل مجموعة',
+      domain: 'learning',
+      type: 'innovation',
+      featured: false,
+      evalItems: ['e4', 'e11', 'e6'],
+      challenge:
+        'أسئلة الدرس التقليدية تقيس التذكّر، ولا تكشف هل تستطيع الطالبة توظيف الذكاء الاصطناعي ومكونات App Inventor في موقف واقعي وتبرير اختيارها.',
+      solution:
+        'ورقة عمل جماعية من إعداد المعلمة لدرس الذكاء الاصطناعي في الواقع العملي (تقنية رقمية 3 — الصف الثالث الثانوي)، طُبّقت في 1448/4/17 بخمس مهام متدرجة:\n' +
+        '1) صمّم حلّك: فكرة تطبيق مساعد ذكي لإدارة المهام الدراسية، مع المزايا والفئة المستهدفة (ابتكار).\n' +
+        '2) حلّل الموقف: اختيار فئة المكونات المناسبة في واجهة MIT App Inventor مع التبرير (تحليل).\n' +
+        '3) اكتشف الخطأ: خطأ في إعدادات مكوّن HorizontalArrangement وكيفية تصحيحه (تقويم).\n' +
+        '4) قارن واختر: بين TextBox وLabel لمهمة إدخال نص المستخدم مع التبرير (مقارنة).\n' +
+        '5) ماذا تتوقع؟: أثر إضافة مكوّن SpeechRecognizer وكيف يُستفاد منه (تنبؤ).\n' +
+        'وفي أسفل الورقة تقييم ذاتي بإشارات المرور: فهمت واستطعت التبرير، أحتاج مزيداً من التفكير، أحتاج مساعدة.\n' +
+        'بعد التنفيذ ناقشت المعلمة كل مجموعة في إجاباتها وقدّمت تغذية راجعة مكتوبة وشفوية، ثم عرضت نموذج الإجابة المبرَّر لتصحيح الفهم.',
+      tech: ['MIT App Inventor', 'الذكاء الاصطناعي', 'SpeechRecognizer', 'مهارات التفكير العليا'],
+      kpis: [
+        { value: '5 مهام', label: 'تغطي الابتكار والتحليل والتقويم والمقارنة والتنبؤ', src: 'ورقة العمل' },
+        { value: 'كل مجموعة', label: 'نوقشت في إجاباتها وتلقت تغذية راجعة مع نموذج إجابة مبرَّر', src: 'أوراق المجموعات ونموذج الإجابة' },
+        { value: 'تقييم ذاتي', label: 'بإشارات المرور الثلاث في نهاية كل ورقة', src: 'ورقة العمل' }
+      ],
+      sustainability: 'ورقة بقالب ثابت (فكّر، حلّل، استنتج، ابتكر) يتكرر مع كل درس، ونموذج الإجابة المبرَّر مرجع للطالبات عند المراجعة.',
+      link: '',
+      images: ['ai-assistant-worksheets-classes.jpg', 'ai-assistant-worksheet-group.jpg', 'ai-assistant-answer-key.jpg'],
+      tags: ['مهارات التفكير العليا', 'الذكاء الاصطناعي', 'App Inventor', 'تغذية راجعة', 'تقويم ذاتي', 'عمل تعاوني']
     },
     {
       id: 'behavior-tracker-numbers-1448',
