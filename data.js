@@ -286,7 +286,7 @@ const PORTFOLIO_DATA = {
         ] }
       ] },
       e4: { desc: 'التنويع في استراتيجيات التدريس (التفصيل في قسم «الاستراتيجيات»)', groups: [ { evidence: [
-          { label: 'مهارات التفكير العليا: ورقة «مساعد الذكاء الاصطناعي» بخمس مهام', work: 'ai-assistant-hots-worksheet-1448', img: 'ai-assistant-answer-key.jpg' },
+          { label: 'مهارات التفكير العليا: ورقة «مساعد الذكاء الاصطناعي» بخمس مهام', work: 'ai-assistant-hots-worksheet-1448', img: 'ai-assistant-worksheets-classes.jpg' },
         { label: 'التعلم بالمحطات', work: 'sdlc-review-app', img: 'sdlc-stations.jpg' },
         { label: 'التعلم باللعب ولعب الأدوار', work: 'game-based-pm-simulation', img: 'play-learning-report.jpg' },
         { label: 'التعلم بالمشاريع بأدوار محاسَبة', work: 'app-inventor-group-projects-1448', img: 'ai2-firstaid-home.jpg' },
@@ -350,7 +350,7 @@ const PORTFOLIO_DATA = {
         { label: 'تقويم تشخيصي (قبلي)', evidence: [
           { label: 'اختبار تشخيصي في بداية الوحدة', work: 'results-analysis-1448', img: 'diagnostic-test.jpg' } ] },
         { label: 'تقويم تكويني', evidence: [
-          { label: 'ورقة «مساعد الذكاء الاصطناعي»: مناقشة وتغذية راجعة شفوية لكل مجموعة', work: 'ai-assistant-hots-worksheet-1448', img: 'ai-assistant-worksheets-classes.jpg' },
+          { label: 'ورقة «مساعد الذكاء الاصطناعي»: مناقشة كل مجموعة ثم ورقة تغذية راجعة بالحل المبرَّر', work: 'ai-assistant-hots-worksheet-1448', img: 'ai-assistant-answer-key.jpg' },
           { label: 'تقييم فردي لحظي ببطاقات بليكرز لكل طالبة', work: 'classroom-analytics-1448', img: 'plickers-saved-tests.jpg' },
           { label: 'اختبار تفاعلي بمحطات ومؤقت', work: 'game-based-pm-simulation', img: 'pm-review-quiz.jpg' },
           { label: 'نقاط وتغذية راجعة في كل محطة', work: 'sdlc-review-app', img: 'sdlc-stations.jpg' } ] },
@@ -990,14 +990,14 @@ const PORTFOLIO_DATA = {
         '4) قارن واختر: بين TextBox وLabel لمهمة إدخال نص المستخدم مع التبرير (مقارنة).\n' +
         '5) ماذا تتوقع؟: أثر إضافة مكوّن SpeechRecognizer وكيف يُستفاد منه (تنبؤ).\n' +
         'وفي أسفل الورقة تقييم ذاتي بإشارات المرور: فهمت واستطعت التبرير، أحتاج مزيداً من التفكير، أحتاج مساعدة.\n' +
-        'بعد التنفيذ ناقشت المعلمة كل مجموعة في إجاباتها وصحّحت لها شفوياً داخل الحصة، ثم عرضت نموذج الإجابة المبرَّر لتصحيح الفهم.',
+        'بعد التنفيذ ناقشت المعلمة كل مجموعة في إجاباتها وصحّحت لها شفوياً، وبعد الانتهاء من مناقشة جميع المجموعات قدّمت لهن ورقة التغذية الراجعة: الحل النموذجي لكل مهمة مع تبريره، لتصحيح الفهم وتثبيته.',
       tech: ['MIT App Inventor', 'الذكاء الاصطناعي', 'SpeechRecognizer', 'مهارات التفكير العليا'],
       kpis: [
         { value: '5 مهام', label: 'تغطي الابتكار والتحليل والتقويم والمقارنة والتنبؤ', src: 'ورقة العمل' },
-        { value: 'كل مجموعة', label: 'نوقشت في إجاباتها وصُحّحت شفوياً، مع نموذج إجابة مبرَّر', src: 'أوراق المجموعات ونموذج الإجابة' },
+        { value: 'كل مجموعة', label: 'نوقشت وصُحّحت شفوياً، ثم تسلّمت الطالبات ورقة تغذية راجعة بالحل المبرَّر لكل مهمة', src: 'أوراق المجموعات وورقة التغذية الراجعة' },
         { value: 'تقييم ذاتي', label: 'بإشارات المرور الثلاث في نهاية كل ورقة', src: 'ورقة العمل' }
       ],
-      sustainability: 'ورقة بقالب ثابت (فكّر، حلّل، استنتج، ابتكر) يتكرر مع كل درس، ونموذج الإجابة المبرَّر مرجع للطالبات عند المراجعة.',
+      sustainability: 'ورقة بقالب ثابت (فكّر، حلّل، استنتج، ابتكر) يتكرر مع كل درس، وورقة التغذية الراجعة مرجع للطالبات عند المراجعة.',
       link: '',
       images: ['ai-assistant-worksheets-classes.jpg', 'ai-assistant-worksheet-group.jpg', 'ai-assistant-answer-key.jpg'],
       tags: ['مهارات التفكير العليا', 'الذكاء الاصطناعي', 'App Inventor', 'تغذية راجعة', 'تقويم ذاتي', 'عمل تعاوني']
